@@ -1,0 +1,98 @@
+{
+  "items": [
+    {
+      "id": "gauze",
+      "name": "绷带",
+      "stack": 6,
+      "sell": 3,
+      "buy": 24,
+      "effect": "heal",
+      "power": 16,
+      "icon": 27
+    },
+    {
+      "id": "boots",
+      "name": "轻便靴",
+      "stack": 1,
+      "sell": 24,
+      "buy": 46,
+      "effect": "gear",
+      "slot": "feet",
+      "speed": 0.12,
+      "icon": 41
+    },
+    {
+      "id": "vest",
+      "name": "纤维护甲",
+      "stack": 1,
+      "sell": 35,
+      "buy": 70,
+      "effect": "gear",
+      "slot": "chest",
+      "armor": 0.12,
+      "icon": 41
+    },
+    {
+      "id": "cells",
+      "name": "电池",
+      "stack": 20,
+      "sell": 2,
+      "buy": 48
+    }
+  ],
+  "weapons": [
+    {
+      "id": "scout",
+      "template": "rifle",
+      "name": "侦察步枪",
+      "mag": 18,
+      "damage": 43,
+      "cooldown": 0.18,
+      "velocity": 4400
+    },
+    {
+      "id": "arcgun",
+      "template": "smg",
+      "name": "脉冲枪",
+      "pool": "cells",
+      "mag": 12,
+      "damage": 32,
+      "cooldown": 0.11
+    },
+    {
+      "id": "axe",
+      "template": "melee",
+      "name": "破门斧",
+      "damage": 54,
+      "cooldown": 0.8
+    }
+  ],
+  "mods": [
+    {
+      "id": "brake",
+      "name": "制退器",
+      "damage": 0.12,
+      "cost": 5
+    }
+  ],
+  "scopes": [
+    {
+      "id": "field",
+      "name": "战术镜",
+      "reach": 0.18,
+      "zoom": 2.5
+    }
+  ],
+  "ammo": [
+    {
+      "id": "fast",
+      "name": "高速弹",
+      "style": 1,
+      "speed": 1.46,
+      "damage": 1.05
+    }
+  ],
+  "slots": [
+    "备用槽"
+  ]
+}

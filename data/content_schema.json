@@ -1,0 +1,1483 @@
+{
+ "version": 3,
+ "tables": {
+  "weapons": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "template": {
+     "type": "enum",
+     "required": true,
+     "options": [
+      "pistol",
+      "smg",
+      "shotgun",
+      "rifle",
+      "sniper",
+      "lmg",
+      "grenade",
+      "rpg",
+      "melee"
+     ]
+    },
+    "skin": {
+     "type": "enum",
+     "options": [
+      "",
+      "tide_pin",
+      "flash_hammer",
+      "amber_finch",
+      "ink_moth",
+      "surf_skate",
+      "fuse_box",
+      "pine_marten",
+      "prism_wasp",
+      "breakwater",
+      "kiln_gate",
+      "cedar_stag",
+      "lunar_shear",
+      "white_squall",
+      "iron_kite",
+      "thorn_crown",
+      "pulse_rail",
+      "far_beacon",
+      "red_shift",
+      "ridge_owl",
+      "null_star",
+      "sea_fort",
+      "forge_bell",
+      "moss_bear",
+      "night_array"
+     ]
+    },
+    "pool": {
+     "type": "ref",
+     "ref": "items",
+     "extra": [
+      "",
+      "grenades"
+     ]
+    },
+    "cost": {
+     "type": "int",
+     "min": 0
+    },
+    "loot": {
+     "type": "bool"
+    },
+    "ingredients": {
+     "type": "list"
+    },
+    "damage": {
+     "type": "number",
+     "min": 0
+    },
+    "cooldown": {
+     "type": "number",
+     "min": 0.001
+    },
+    "mag": {
+     "type": "int",
+     "min": 1
+    },
+    "reload": {
+     "type": "number",
+     "min": 0.001
+    },
+    "cooldown_skill": {
+     "type": "number",
+     "min": 0.001
+    },
+    "range": {
+     "type": "number",
+     "min": 0.001
+    },
+    "noise": {
+     "type": "number",
+     "min": 0
+    },
+    "reach_melee": {
+     "type": "number",
+     "min": 0.001
+    },
+    "radius": {
+     "type": "number",
+     "min": 0.001
+    },
+    "pellets": {
+     "type": "int",
+     "min": 1
+    },
+    "spread": {
+     "type": "number",
+     "min": 0
+    },
+    "penetrate": {
+     "type": "int",
+     "min": 1
+    },
+    "velocity": {
+     "type": "number",
+     "min": 0.001
+    },
+    "crit": {
+     "type": "number",
+     "min": 0,
+     "max": 1
+    },
+    "critical": {
+     "type": "number",
+     "min": 1
+    },
+    "headshot": {
+     "type": "number",
+     "min": 0
+    },
+    "burn_time": {
+     "type": "number",
+     "min": 0
+    },
+    "falloff_start": {
+     "type": "number",
+     "min": 0
+    },
+    "falloff_end": {
+     "type": "number",
+     "min": 0
+    },
+    "falloff_floor": {
+     "type": "number",
+     "min": 0,
+     "max": 1
+    },
+    "kick": {
+     "type": "number",
+     "min": 0,
+     "max": 4
+    },
+    "flash_size": {
+     "type": "number",
+     "min": 0,
+     "max": 5
+    },
+    "traits": {
+     "type": "refs",
+     "ref": "traits"
+    },
+    "rarity": {
+     "type": "enum",
+     "options": [
+      "common",
+      "fine",
+      "rare",
+      "epic",
+      "relic"
+     ]
+    },
+    "tags": {
+     "type": "list"
+    },
+    "description": {
+     "type": "textarea"
+    },
+    "body_png": {
+     "type": "text"
+    },
+    "action_png": {
+     "type": "text"
+    },
+    "magazine_png": {
+     "type": "text"
+    }
+   },
+   "base": [
+    "pistol",
+    "smg",
+    "shotgun",
+    "rifle",
+    "sniper",
+    "lmg",
+    "grenade",
+    "rpg",
+    "melee"
+   ],
+   "fixed": false
+  },
+  "items": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "effect": {
+     "type": "enum",
+     "options": [
+      "",
+      "heal",
+      "food",
+      "stamina",
+      "gear",
+      "armor",
+      "energy",
+      "fuel",
+      "parts",
+      "serum",
+      "grenades",
+      "shells",
+      "cash"
+     ]
+    },
+    "icon_key": {
+     "type": "enum",
+     "options": [
+      "",
+      "ammo",
+      "wood",
+      "food",
+      "medkit",
+      "gauze",
+      "suture",
+      "splint",
+      "trauma",
+      "water",
+      "beef",
+      "rice",
+      "chocolate",
+      "peach",
+      "cracker",
+      "drymeal",
+      "noodle",
+      "boost",
+      "coffee",
+      "salt",
+      "mint",
+      "filter",
+      "capsule",
+      "saline",
+      "purifier",
+      "wire",
+      "cells",
+      "fuse",
+      "board",
+      "diesel",
+      "gas",
+      "oil",
+      "battery",
+      "plate",
+      "repair",
+      "lining",
+      "fragpack",
+      "shellpack",
+      "wallet",
+      "coin",
+      "memory",
+      "boots",
+      "vest",
+      "helmet",
+      "mask",
+      "gloves",
+      "pack",
+      "heavy_vest",
+      "pads",
+      "belt",
+      "snowboots",
+      "watch",
+      "pendant",
+      "mag",
+      "sight",
+      "suppressor",
+      "power",
+      "brake",
+      "shroud",
+      "compensator",
+      "blastcone",
+      "shortmag",
+      "drum",
+      "fastmag",
+      "boxmag",
+      "grip",
+      "bipod",
+      "stock",
+      "pad",
+      "laser",
+      "regulator",
+      "cooler",
+      "coil",
+      "field",
+      "thermal",
+      "reflex",
+      "rangefinder",
+      "fast",
+      "glass",
+      "frost",
+      "tracer",
+      "metal_scrap",
+      "fabric",
+      "resin",
+      "alcohol",
+      "herb",
+      "grain",
+      "powder",
+      "shard",
+      "alloy",
+      "weave",
+      "sterile",
+      "detonator",
+      "salve",
+      "field_meal",
+      "gel",
+      "neutralizer"
+     ]
+    },
+    "icon": {
+     "type": "int",
+     "min": 0,
+     "max": 55
+    },
+    "power": {
+     "type": "number",
+     "min": 0.001
+    },
+    "stack": {
+     "type": "int",
+     "min": 1,
+     "required": true
+    },
+    "sell": {
+     "type": "int",
+     "min": 0,
+     "required": true
+    },
+    "buy": {
+     "type": "int",
+     "min": 0
+    },
+    "salvage": {
+     "type": "int",
+     "min": 1
+    },
+    "lockout": {
+     "type": "number",
+     "min": 0,
+     "max": 300
+    },
+    "after": {
+     "type": "enum",
+     "options": [
+      "",
+      "heal",
+      "food",
+      "stamina",
+      "serum",
+      "armor"
+     ]
+    },
+    "after_power": {
+     "type": "number",
+     "min": 0.01
+    },
+    "duration": {
+     "type": "number",
+     "min": 0.1,
+     "max": 300
+    },
+    "crate": {
+     "type": "bool"
+    },
+    "slot": {
+     "type": "text"
+    },
+    "speed": {
+     "type": "number",
+     "min": -1
+    },
+    "armor": {
+     "type": "number",
+     "min": -1
+    },
+    "damage": {
+     "type": "number",
+     "min": -1
+    },
+    "traits": {
+     "type": "refs",
+     "ref": "traits"
+    },
+    "rarity": {
+     "type": "enum",
+     "options": [
+      "common",
+      "fine",
+      "rare",
+      "epic",
+      "relic"
+     ]
+    },
+    "tags": {
+     "type": "list"
+    },
+    "description": {
+     "type": "textarea"
+    },
+    "icon_png": {
+     "type": "text"
+    }
+   },
+   "base": [
+    "ammo",
+    "wood",
+    "food",
+    "medkit"
+   ],
+   "fixed": false
+  },
+  "mods": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "icon_key": {
+     "type": "enum",
+     "options": [
+      "",
+      "ammo",
+      "wood",
+      "food",
+      "medkit",
+      "gauze",
+      "suture",
+      "splint",
+      "trauma",
+      "water",
+      "beef",
+      "rice",
+      "chocolate",
+      "peach",
+      "cracker",
+      "drymeal",
+      "noodle",
+      "boost",
+      "coffee",
+      "salt",
+      "mint",
+      "filter",
+      "capsule",
+      "saline",
+      "purifier",
+      "wire",
+      "cells",
+      "fuse",
+      "board",
+      "diesel",
+      "gas",
+      "oil",
+      "battery",
+      "plate",
+      "repair",
+      "lining",
+      "fragpack",
+      "shellpack",
+      "wallet",
+      "coin",
+      "memory",
+      "boots",
+      "vest",
+      "helmet",
+      "mask",
+      "gloves",
+      "pack",
+      "heavy_vest",
+      "pads",
+      "belt",
+      "snowboots",
+      "watch",
+      "pendant",
+      "mag",
+      "sight",
+      "suppressor",
+      "power",
+      "brake",
+      "shroud",
+      "compensator",
+      "blastcone",
+      "shortmag",
+      "drum",
+      "fastmag",
+      "boxmag",
+      "grip",
+      "bipod",
+      "stock",
+      "pad",
+      "laser",
+      "regulator",
+      "cooler",
+      "coil",
+      "field",
+      "thermal",
+      "reflex",
+      "rangefinder",
+      "fast",
+      "glass",
+      "frost",
+      "tracer",
+      "metal_scrap",
+      "fabric",
+      "resin",
+      "alcohol",
+      "herb",
+      "grain",
+      "powder",
+      "shard",
+      "alloy",
+      "weave",
+      "sterile",
+      "detonator",
+      "salve",
+      "field_meal",
+      "gel",
+      "neutralizer"
+     ]
+    },
+    "mount": {
+     "type": "text"
+    },
+    "cost": {
+     "type": "int",
+     "min": 0
+    },
+    "damage": {
+     "type": "number",
+     "min": -1
+    },
+    "rate": {
+     "type": "number",
+     "min": -1
+    },
+    "reload": {
+     "type": "number",
+     "min": -1
+    },
+    "mag": {
+     "type": "number",
+     "min": -1
+    },
+    "velocity": {
+     "type": "number",
+     "min": -1
+    },
+    "spread": {
+     "type": "number",
+     "min": -1
+    },
+    "noise": {
+     "type": "number",
+     "min": -1
+    },
+    "traits": {
+     "type": "refs",
+     "ref": "traits"
+    },
+    "rarity": {
+     "type": "enum",
+     "options": [
+      "common",
+      "fine",
+      "rare",
+      "epic",
+      "relic"
+     ]
+    },
+    "tags": {
+     "type": "list"
+    },
+    "description": {
+     "type": "textarea"
+    },
+    "icon_png": {
+     "type": "text"
+    }
+   },
+   "base": [
+    "mag",
+    "sight",
+    "suppressor",
+    "power"
+   ],
+   "fixed": false
+  },
+  "scopes": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "icon_key": {
+     "type": "enum",
+     "options": [
+      "",
+      "ammo",
+      "wood",
+      "food",
+      "medkit",
+      "gauze",
+      "suture",
+      "splint",
+      "trauma",
+      "water",
+      "beef",
+      "rice",
+      "chocolate",
+      "peach",
+      "cracker",
+      "drymeal",
+      "noodle",
+      "boost",
+      "coffee",
+      "salt",
+      "mint",
+      "filter",
+      "capsule",
+      "saline",
+      "purifier",
+      "wire",
+      "cells",
+      "fuse",
+      "board",
+      "diesel",
+      "gas",
+      "oil",
+      "battery",
+      "plate",
+      "repair",
+      "lining",
+      "fragpack",
+      "shellpack",
+      "wallet",
+      "coin",
+      "memory",
+      "boots",
+      "vest",
+      "helmet",
+      "mask",
+      "gloves",
+      "pack",
+      "heavy_vest",
+      "pads",
+      "belt",
+      "snowboots",
+      "watch",
+      "pendant",
+      "mag",
+      "sight",
+      "suppressor",
+      "power",
+      "brake",
+      "shroud",
+      "compensator",
+      "blastcone",
+      "shortmag",
+      "drum",
+      "fastmag",
+      "boxmag",
+      "grip",
+      "bipod",
+      "stock",
+      "pad",
+      "laser",
+      "regulator",
+      "cooler",
+      "coil",
+      "field",
+      "thermal",
+      "reflex",
+      "rangefinder",
+      "fast",
+      "glass",
+      "frost",
+      "tracer",
+      "metal_scrap",
+      "fabric",
+      "resin",
+      "alcohol",
+      "herb",
+      "grain",
+      "powder",
+      "shard",
+      "alloy",
+      "weave",
+      "sterile",
+      "detonator",
+      "salve",
+      "field_meal",
+      "gel",
+      "neutralizer"
+     ]
+    },
+    "cost": {
+     "type": "int",
+     "min": 0
+    },
+    "zoom": {
+     "type": "number",
+     "min": 0
+    },
+    "reach": {
+     "type": "number",
+     "min": 0
+    },
+    "traits": {
+     "type": "refs",
+     "ref": "traits"
+    },
+    "rarity": {
+     "type": "enum",
+     "options": [
+      "common",
+      "fine",
+      "rare",
+      "epic",
+      "relic"
+     ]
+    },
+    "tags": {
+     "type": "list"
+    },
+    "description": {
+     "type": "textarea"
+    },
+    "icon_png": {
+     "type": "text"
+    }
+   },
+   "base": [
+    "none",
+    "red",
+    "2x",
+    "4x",
+    "8x"
+   ],
+   "fixed": false
+  },
+  "ammo": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "icon_key": {
+     "type": "enum",
+     "options": [
+      "",
+      "ammo",
+      "wood",
+      "food",
+      "medkit",
+      "gauze",
+      "suture",
+      "splint",
+      "trauma",
+      "water",
+      "beef",
+      "rice",
+      "chocolate",
+      "peach",
+      "cracker",
+      "drymeal",
+      "noodle",
+      "boost",
+      "coffee",
+      "salt",
+      "mint",
+      "filter",
+      "capsule",
+      "saline",
+      "purifier",
+      "wire",
+      "cells",
+      "fuse",
+      "board",
+      "diesel",
+      "gas",
+      "oil",
+      "battery",
+      "plate",
+      "repair",
+      "lining",
+      "fragpack",
+      "shellpack",
+      "wallet",
+      "coin",
+      "memory",
+      "boots",
+      "vest",
+      "helmet",
+      "mask",
+      "gloves",
+      "pack",
+      "heavy_vest",
+      "pads",
+      "belt",
+      "snowboots",
+      "watch",
+      "pendant",
+      "mag",
+      "sight",
+      "suppressor",
+      "power",
+      "brake",
+      "shroud",
+      "compensator",
+      "blastcone",
+      "shortmag",
+      "drum",
+      "fastmag",
+      "boxmag",
+      "grip",
+      "bipod",
+      "stock",
+      "pad",
+      "laser",
+      "regulator",
+      "cooler",
+      "coil",
+      "field",
+      "thermal",
+      "reflex",
+      "rangefinder",
+      "fast",
+      "glass",
+      "frost",
+      "tracer",
+      "metal_scrap",
+      "fabric",
+      "resin",
+      "alcohol",
+      "herb",
+      "grain",
+      "powder",
+      "shard",
+      "alloy",
+      "weave",
+      "sterile",
+      "detonator",
+      "salve",
+      "field_meal",
+      "gel",
+      "neutralizer"
+     ]
+    },
+    "style": {
+     "type": "enum",
+     "integer": true,
+     "options": [
+      0,
+      1,
+      2
+     ]
+    },
+    "speed": {
+     "type": "number",
+     "min": 0.001
+    },
+    "damage": {
+     "type": "number",
+     "min": 0
+    },
+    "trail_color": {
+     "type": "text"
+    },
+    "trail_length": {
+     "type": "number",
+     "min": 0.05,
+     "max": 5
+    },
+    "trail_width": {
+     "type": "number",
+     "min": 0.05,
+     "max": 5
+    },
+    "traits": {
+     "type": "refs",
+     "ref": "traits"
+    },
+    "rarity": {
+     "type": "enum",
+     "options": [
+      "common",
+      "fine",
+      "rare",
+      "epic",
+      "relic"
+     ]
+    },
+    "tags": {
+     "type": "list"
+    },
+    "description": {
+     "type": "textarea"
+    },
+    "icon_png": {
+     "type": "text"
+    }
+   },
+   "base": [
+    "standard",
+    "ap",
+    "fire"
+   ],
+   "fixed": false
+  },
+  "slots": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    }
+   },
+   "base": [
+    "主槽",
+    "副槽"
+   ],
+   "fixed": false
+  },
+  "traits": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "trigger": {
+     "type": "enum",
+     "required": true,
+     "options": [
+      "shot",
+      "contact",
+      "hit",
+      "kill",
+      "reload",
+      "equip",
+      "hurt",
+      "skill"
+     ]
+    },
+    "condition": {
+     "type": "enum",
+     "options": [
+      "always",
+      "aim",
+      "still",
+      "moving",
+      "low_hp",
+      "low_ammo",
+      "first",
+      "last",
+      "elite",
+      "near",
+      "far",
+      "buff"
+     ]
+    },
+    "threshold": {
+     "type": "number",
+     "min": 0
+    },
+    "also": {
+     "type": "enum",
+     "options": [
+      "always",
+      "aim",
+      "still",
+      "moving",
+      "low_hp",
+      "low_ammo",
+      "first",
+      "last",
+      "elite",
+      "near",
+      "far",
+      "buff"
+     ]
+    },
+    "threshold2": {
+     "type": "number",
+     "min": 0
+    },
+    "every": {
+     "type": "int",
+     "min": 1
+    },
+    "chance": {
+     "type": "number",
+     "min": 0,
+     "max": 1
+    },
+    "interval": {
+     "type": "number",
+     "min": 0
+    },
+    "effect": {
+     "type": "enum",
+     "required": true,
+     "options": [
+      "damage",
+      "rate",
+      "range",
+      "velocity",
+      "spread",
+      "pierce",
+      "pellets",
+      "reload_speed",
+      "impact_damage",
+      "heal",
+      "armor",
+      "stamina",
+      "energy",
+      "cooldown",
+      "burn",
+      "slow",
+      "surplus"
+     ]
+    },
+    "amount": {
+     "type": "number",
+     "required": true
+    },
+    "duration": {
+     "type": "number",
+     "min": 0
+    },
+    "stacks": {
+     "type": "int",
+     "min": 1
+    },
+    "scale_field": {
+     "type": "text"
+    },
+    "description": {
+     "type": "textarea"
+    }
+   },
+   "base": [],
+   "fixed": false
+  },
+  "recipes": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "ingredients": {
+     "type": "list"
+    },
+    "station": {
+     "type": "ref",
+     "ref": "buildings",
+     "required": true
+    },
+    "seconds": {
+     "type": "number",
+     "min": 0.001,
+     "required": true
+    },
+    "cost": {
+     "type": "int",
+     "min": 0,
+     "required": true
+    },
+    "output": {
+     "type": "ref",
+     "ref": "items",
+     "onlyNew": true
+    },
+    "count": {
+     "type": "int",
+     "min": 1,
+     "onlyNew": true
+    }
+   },
+   "base": [
+    "armor",
+    "medkit",
+    "food",
+    "ammo",
+    "energy",
+    "serum"
+   ],
+   "fixed": false
+  },
+  "drops": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "source": {
+     "type": "enum",
+     "required": true,
+     "options": [
+      "crate",
+      "kill",
+      "house",
+      "house_0",
+      "house_1",
+      "house_2",
+      "house_3",
+      "house_4",
+      "house_5",
+      "house_6",
+      "house_7",
+      "house_8",
+      "house_9",
+      "house_10",
+      "house_11",
+      "house_12",
+      "house_13",
+      "house_14",
+      "house_15",
+      "house_16",
+      "house_17",
+      "house_18",
+      "house_19",
+      "house_20",
+      "house_21",
+      "house_22",
+      "house_23"
+     ]
+    },
+    "item": {
+     "type": "ref",
+     "ref": "items",
+     "required": true
+    },
+    "chance": {
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "required": true
+    },
+    "minimum": {
+     "type": "int",
+     "min": 1,
+     "required": true
+    },
+    "maximum": {
+     "type": "int",
+     "min": 1,
+     "required": true
+    }
+   },
+   "base": [],
+   "fixed": false
+  },
+  "npcs": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "job": {
+     "type": "enum",
+     "integer": true,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "trait": {
+     "type": "int",
+     "min": 0,
+     "max": 6
+    },
+    "hp": {
+     "type": "number",
+     "min": 0.01
+    },
+    "damage": {
+     "type": "number",
+     "min": 0
+    },
+    "cooldown": {
+     "type": "number",
+     "min": 0.01
+    },
+    "range": {
+     "type": "number",
+     "min": 0.01
+    },
+    "rarity": {
+     "type": "enum",
+     "options": [
+      "common",
+      "fine",
+      "rare",
+      "epic",
+      "relic"
+     ]
+    },
+    "tags": {
+     "type": "list"
+    },
+    "description": {
+     "type": "textarea"
+    }
+   },
+   "base": [],
+   "fixed": false
+  },
+  "enemies": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "level": {
+     "type": "int",
+     "min": 1,
+     "max": 9,
+     "readonly": true
+    },
+    "clan": {
+     "type": "text"
+    },
+    "origin": {
+     "type": "text",
+     "readonly": true
+    },
+    "place": {
+     "type": "text"
+    },
+    "skill": {
+     "type": "text"
+    },
+    "hp": {
+     "type": "number",
+     "min": 0.01
+    },
+    "damage": {
+     "type": "number",
+     "min": 0
+    },
+    "speed": {
+     "type": "number",
+     "min": 0
+    },
+    "interval": {
+     "type": "number",
+     "min": 0.01
+    },
+    "counter": {
+     "type": "textarea"
+    }
+   },
+   "base": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27"
+   ],
+   "fixed": true
+  },
+  "buildings": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "hp": {
+     "type": "int",
+     "min": 1
+    },
+    "cost": {
+     "type": "int",
+     "min": 0
+    }
+   },
+   "base": [
+    "core",
+    "barricade",
+    "gun",
+    "lab",
+    "tower",
+    "mortar",
+    "spikes",
+    "radar",
+    "hmg",
+    "wall",
+    "lamp",
+    "generator",
+    "solar",
+    "windmill",
+    "anomaly_gen",
+    "containment",
+    "workbench",
+    "converter",
+    "fabricator",
+    "food_synth",
+    "med_station",
+    "potion_brewer",
+    "cannon",
+    "storage"
+   ],
+   "fixed": true
+  },
+  "cars": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "capacity": {
+     "type": "int",
+     "min": 0
+    }
+   },
+   "base": [
+    "sedan",
+    "sedan-sports",
+    "hatchback-sports",
+    "taxi",
+    "suv",
+    "police",
+    "ambulance",
+    "van",
+    "delivery",
+    "firetruck",
+    "garbage-truck",
+    "truck",
+    "tank",
+    "light_tank",
+    "armored_car",
+    "radar_tank",
+    "technical",
+    "apc",
+    "apc_heavy",
+    "rocket_truck",
+    "heli_attack",
+    "heli_transport"
+   ],
+   "fixed": true
+  },
+  "skills": {
+   "fields": {
+    "id": {
+     "type": "text",
+     "required": true
+    },
+    "name": {
+     "type": "text",
+     "required": true
+    },
+    "description": {
+     "type": "textarea"
+    },
+    "pool": {
+     "type": "multi",
+     "required": true,
+     "options": [
+      "damage",
+      "mag",
+      "reload",
+      "speed",
+      "energy",
+      "heal",
+      "turret",
+      "repair",
+      "machine",
+      "life",
+      "ration",
+      "quiet"
+     ]
+    }
+   },
+   "base": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "fixed": true
+  }
+ }
+}

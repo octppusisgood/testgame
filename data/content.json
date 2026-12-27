@@ -1,0 +1,4453 @@
+{
+ "editor": {
+  "version": 3,
+  "fields": {
+   "weapons": [
+    {
+     "key": "chain_bonus",
+     "label": "连破每层伤害",
+     "type": "number",
+     "min": 0,
+     "max": 1,
+     "hint": "棘冠连破特性从此读取倍率。0.08 代表每层 +8%。"
+    },
+    {
+     "key": "series",
+     "label": "装备系列",
+     "type": "ref",
+     "ref": "series",
+     "hint": "图鉴分组，留空表示无系列。"
+    }
+   ],
+   "traits": [
+    {
+     "key": "refund_cap",
+     "label": "单次返弹上限",
+     "type": "int",
+     "min": 0,
+     "hint": "仅供返还备弹处理器读取。"
+    }
+   ],
+   "series": [
+    {
+     "key": "finish",
+     "label": "视觉识别",
+     "type": "text"
+    },
+    {
+     "key": "color",
+     "label": "标志色",
+     "type": "text"
+    }
+   ]
+  },
+  "sections": {
+   "series": "装备系列"
+  }
+ },
+ "weapons": [
+  {
+   "id": "tide_pin",
+   "name": "潮针",
+   "template": "pistol",
+   "skin": "tide_pin",
+   "damage": 26,
+   "cooldown": 0.18,
+   "mag": 9,
+   "reload": 1.15,
+   "range": 33,
+   "spread": 0.033,
+   "pellets": 1,
+   "penetrate": 1,
+   "velocity": 2640,
+   "noise": 0.72,
+   "kick": 0.73,
+   "flash_size": 0.84,
+   "cost": 6,
+   "traits": [
+    "prime"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "coast"
+   },
+   "description": "满匣首发更精准，适合短促点射。",
+   "loot": true,
+   "cooldown_skill": 8,
+   "rarity": "fine",
+   "tags": [
+    "手枪",
+    "海岸巡防"
+   ]
+  },
+  {
+   "id": "flash_hammer",
+   "name": "霹锤",
+   "template": "pistol",
+   "skin": "flash_hammer",
+   "damage": 43,
+   "cooldown": 0.32,
+   "mag": 5,
+   "reload": 1.55,
+   "range": 26,
+   "spread": 0.026,
+   "pellets": 1,
+   "penetrate": 1,
+   "velocity": 2270,
+   "noise": 1.22,
+   "kick": 1.33,
+   "flash_size": 1.43,
+   "cost": 7,
+   "traits": [
+    "last"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "foundry"
+   },
+   "description": "最后一发提高威力，鼓励打空再换弹。",
+   "loot": true,
+   "cooldown_skill": 8,
+   "rarity": "fine",
+   "tags": [
+    "手枪",
+    "熔炉救援"
+   ]
+  },
+  {
+   "id": "amber_finch",
+   "name": "琥珀雀",
+   "template": "pistol",
+   "skin": "amber_finch",
+   "damage": 23,
+   "cooldown": 0.155,
+   "mag": 12,
+   "reload": 1.48,
+   "range": 29,
+   "spread": 0.049,
+   "pellets": 1,
+   "penetrate": 1,
+   "velocity": 2590,
+   "noise": 0.91,
+   "kick": 0.74,
+   "flash_size": 0.82,
+   "cost": 8,
+   "traits": [
+    "planted",
+    "wind"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "forest"
+   },
+   "description": "站定后精度提高，击杀可略微恢复体力。",
+   "loot": true,
+   "cooldown_skill": 8,
+   "rarity": "fine",
+   "tags": [
+    "手枪",
+    "松林猎手"
+   ],
+   "crit": 0.06,
+   "critical": 1.65
+  },
+  {
+   "id": "ink_moth",
+   "name": "墨蛾",
+   "template": "pistol",
+   "skin": "ink_moth",
+   "damage": 24,
+   "cooldown": 0.17,
+   "mag": 8,
+   "reload": 0.97,
+   "range": 28,
+   "spread": 0.042,
+   "pellets": 1,
+   "penetrate": 1,
+   "velocity": 2410,
+   "noise": 0.63,
+   "kick": 0.85,
+   "flash_size": 0.62,
+   "cost": 7,
+   "traits": [
+    "focus"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "prism"
+   },
+   "description": "准星压住敌人后短暂收紧散布，适合连续补枪。",
+   "loot": true,
+   "cooldown_skill": 8,
+   "rarity": "fine",
+   "tags": [
+    "手枪",
+    "星夜棱镜"
+   ],
+   "headshot": 1.46
+  },
+  {
+   "id": "surf_skate",
+   "name": "踏浪",
+   "template": "smg",
+   "skin": "surf_skate",
+   "damage": 13,
+   "cooldown": 0.074,
+   "mag": 28,
+   "reload": 0.89,
+   "range": 37,
+   "spread": 0.046,
+   "pellets": 1,
+   "penetrate": 1,
+   "velocity": 2910,
+   "noise": 0.78,
+   "kick": 0.82,
+   "flash_size": 0.94,
+   "cost": 9,
+   "traits": [
+    "skate"
+   ],
+   "pool": "ammo",
+   "attrs": {
+    "series": "coast"
+   },
+   "description": "移动中保持连射精度。",
+   "loot": true,
+   "cooldown_skill": 14,
+   "rarity": "fine",
+   "tags": [
+    "冲锋枪",
+    "海岸巡防"
+   ],
+   "falloff_start": 430,
+   "falloff_end": 660,
+   "falloff_floor": 0.77
+  },
+  {
+   "id": "fuse_box",
+   "name": "熔芯",
+   "template": "smg",
+   "skin": "fuse_box",
+   "damage": 11,
+   "cooldown": 0.066,
+   "mag": 22,
+   "reload": 1.18,
+   "range": 32,
+   "spread": 0.071,
+   "pellets": 1,
+   "penetrate": 1,
+   "velocity": 2670,
+   "noise": 1.18,
+   "kick": 1.2,
+   "flash_size": 1.32,
+   "cost": 11,
+   "traits": [
+    "first_burst",
+    "ignition"
+   ],
+   "pool": "ammo",
+   "attrs": {
+    "series": "foundry"
+   },
+   "description": "开火初段射速较高，近距离命中可点燃敌人。",
+   "loot": true,
+   "cooldown_skill": 14,
+   "rarity": "fine",
+   "tags": [
+    "冲锋枪",
+    "熔炉救援"
+   ],
+   "ingredients": [
+    "wire"
+   ]
+  },
+  {
+   "id": "pine_marten",
+   "name": "林貂",
+   "template": "smg",
+   "skin": "pine_marten",
+   "damage": 14,
+   "cooldown": 0.081,
+   "mag": 54,
+   "reload": 1.85,
+   "range": 41,
+   "spread": 0.048,
+   "pellets": 1,
+   "penetrate": 1,
+   "velocity": 2970,
+   "noise": 0.98,
+   "kick": 0.89,
+   "flash_size": 1.0,
+   "cost": 11,
+   "traits": [
+    "drum_rush"
+   ],
+   "pool": "ammo",
+   "attrs": {
+    "series": "forest"
+   },
+   "description": "大弹鼓适合压制，以较长换弹时间平衡。",
+   "loot": true,
+   "cooldown_skill": 14,
+   "rarity": "fine",
+   "tags": [
+    "冲锋枪",
+    "松林猎手"
+   ],
+   "ingredients": [
+    "fabric"
+   ]
+  },
+  {
+   "id": "prism_wasp",
+   "name": "棱蜂",
+   "template": "smg",
+   "skin": "prism_wasp",
+   "damage": 12,
+   "cooldown": 0.07,
+   "mag": 25,
+   "reload": 1.03,
+   "range": 36,
+   "spread": 0.042,
+   "pellets": 1,
+   "penetrate": 1,
+   "velocity": 3170,
+   "noise": 0.86,
+   "kick": 0.76,
+   "flash_size": 0.78,
+   "cost": 12,
+   "traits": [
+    "draw"
+   ],
+   "pool": "ammo",
+   "attrs": {
+    "series": "prism"
+   },
+   "description": "切入武器后短时提高攻速。",
+   "loot": true,
+   "cooldown_skill": 14,
+   "rarity": "fine",
+   "tags": [
+    "冲锋枪",
+    "星夜棱镜"
+   ],
+   "ingredients": [
+    "resin"
+   ]
+  },
+  {
+   "id": "breakwater",
+   "name": "防波堤",
+   "template": "shotgun",
+   "skin": "breakwater",
+   "damage": 15,
+   "cooldown": 0.76,
+   "mag": 6,
+   "reload": 2.45,
+   "range": 24,
+   "spread": 0.185,
+   "pellets": 8,
+   "penetrate": 1,
+   "velocity": 2470,
+   "noise": 1.2,
+   "kick": 1.0,
+   "flash_size": 1.04,
+   "cost": 10,
+   "traits": [
+    "focus"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "coast"
+   },
+   "description": "准星压住敌人时弹丸更集中，适合在桥头守线。",
+   "loot": true,
+   "cooldown_skill": 12,
+   "rarity": "fine",
+   "tags": [
+    "霰弹枪",
+    "海岸巡防"
+   ]
+  },
+  {
+   "id": "kiln_gate",
+   "name": "炉门",
+   "template": "shotgun",
+   "skin": "kiln_gate",
+   "damage": 18,
+   "cooldown": 0.96,
+   "mag": 4,
+   "reload": 2.18,
+   "range": 17,
+   "spread": 0.24,
+   "pellets": 9,
+   "penetrate": 1,
+   "velocity": 2040,
+   "noise": 1.48,
+   "kick": 1.33,
+   "flash_size": 1.41,
+   "cost": 11,
+   "traits": [
+    "slag"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "foundry"
+   },
+   "description": "近距离命中可额外点燃目标。",
+   "loot": true,
+   "cooldown_skill": 12,
+   "rarity": "fine",
+   "tags": [
+    "霰弹枪",
+    "熔炉救援"
+   ],
+   "ingredients": [
+    "powder"
+   ]
+  },
+  {
+   "id": "cedar_stag",
+   "name": "杉鹿",
+   "template": "shotgun",
+   "skin": "cedar_stag",
+   "damage": 19,
+   "cooldown": 0.83,
+   "mag": 5,
+   "reload": 2.94,
+   "range": 22,
+   "spread": 0.163,
+   "pellets": 7,
+   "penetrate": 1,
+   "velocity": 2220,
+   "noise": 1.17,
+   "kick": 1.08,
+   "flash_size": 1.14,
+   "cost": 12,
+   "traits": [
+    "crown"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "forest"
+   },
+   "description": "首发弹丸数增加，装填节奏偏慢。",
+   "loot": true,
+   "cooldown_skill": 12,
+   "rarity": "fine",
+   "tags": [
+    "霰弹枪",
+    "松林猎手"
+   ],
+   "ingredients": [
+    "metal_scrap"
+   ]
+  },
+  {
+   "id": "lunar_shear",
+   "name": "月剪",
+   "template": "shotgun",
+   "skin": "lunar_shear",
+   "damage": 14,
+   "cooldown": 0.73,
+   "mag": 7,
+   "reload": 2.61,
+   "range": 23,
+   "spread": 0.161,
+   "pellets": 8,
+   "penetrate": 1,
+   "velocity": 2400,
+   "noise": 1.06,
+   "kick": 0.96,
+   "flash_size": 0.93,
+   "cost": 14,
+   "traits": [
+    "wander",
+    "anchor"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "prism"
+   },
+   "description": "移动时散布扩大，静止时准星压住敌人可提高穿透。",
+   "loot": true,
+   "cooldown_skill": 12,
+   "rarity": "rare",
+   "tags": [
+    "霰弹枪",
+    "星夜棱镜"
+   ],
+   "ingredients": [
+    "powder*2"
+   ]
+  },
+  {
+   "id": "white_squall",
+   "name": "白飑",
+   "template": "rifle",
+   "skin": "white_squall",
+   "damage": 31,
+   "cooldown": 0.12,
+   "mag": 30,
+   "reload": 1.67,
+   "range": 79,
+   "spread": 0.022,
+   "pellets": 1,
+   "penetrate": 2,
+   "velocity": 4010,
+   "noise": 0.93,
+   "kick": 0.89,
+   "flash_size": 0.89,
+   "cost": 13,
+   "traits": [
+    "focus",
+    "wander"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "coast"
+   },
+   "description": "准星压住敌人后点射更稳定，连续移动时精度回落。",
+   "loot": true,
+   "cooldown_skill": 12,
+   "rarity": "rare",
+   "tags": [
+    "步枪",
+    "海岸巡防"
+   ],
+   "ingredients": [
+    "metal_scrap*2"
+   ]
+  },
+  {
+   "id": "iron_kite",
+   "name": "铁鸢",
+   "template": "rifle",
+   "skin": "iron_kite",
+   "damage": 28,
+   "cooldown": 0.116,
+   "mag": 22,
+   "reload": 1.44,
+   "range": 62,
+   "spread": 0.03,
+   "pellets": 1,
+   "penetrate": 2,
+   "velocity": 3370,
+   "noise": 1.28,
+   "kick": 1.24,
+   "flash_size": 1.19,
+   "cost": 13,
+   "traits": [
+    "reset"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "foundry"
+   },
+   "description": "换弹后短时提高射速，适合突进。",
+   "loot": true,
+   "cooldown_skill": 12,
+   "rarity": "rare",
+   "tags": [
+    "步枪",
+    "熔炉救援"
+   ],
+   "ingredients": [
+    "resin*2"
+   ]
+  },
+  {
+   "id": "thorn_crown",
+   "name": "棘冠",
+   "template": "rifle",
+   "skin": "thorn_crown",
+   "damage": 30,
+   "cooldown": 0.133,
+   "mag": 26,
+   "reload": 1.78,
+   "range": 74,
+   "spread": 0.022,
+   "pellets": 1,
+   "penetrate": 2,
+   "velocity": 3540,
+   "noise": 0.88,
+   "kick": 0.96,
+   "flash_size": 0.86,
+   "cost": 16,
+   "traits": [
+    "thorns"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "forest",
+    "chain_bonus": 0.085
+   },
+   "description": "击杀后短时提高伤害，适合连续清敌。",
+   "loot": true,
+   "cooldown_skill": 12,
+   "rarity": "rare",
+   "tags": [
+    "步枪",
+    "松林猎手"
+   ],
+   "ingredients": [
+    "alloy",
+    "wire*2"
+   ]
+  },
+  {
+   "id": "pulse_rail",
+   "name": "脉轨",
+   "template": "rifle",
+   "skin": "pulse_rail",
+   "damage": 31,
+   "cooldown": 0.13,
+   "mag": 28,
+   "reload": 2.02,
+   "range": 72,
+   "spread": 0.019,
+   "pellets": 1,
+   "penetrate": 2,
+   "velocity": 3760,
+   "noise": 0.94,
+   "kick": 0.83,
+   "flash_size": 1.09,
+   "cost": 17,
+   "traits": [
+    "surge",
+    "phase"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "prism"
+   },
+   "description": "技能期间射击增加弹速和穿透。",
+   "loot": true,
+   "cooldown_skill": 12,
+   "rarity": "epic",
+   "tags": [
+    "步枪",
+    "星夜棱镜"
+   ],
+   "ingredients": [
+    "board",
+    "shard"
+   ]
+  },
+  {
+   "id": "far_beacon",
+   "name": "远灯",
+   "template": "sniper",
+   "skin": "far_beacon",
+   "damage": 108,
+   "cooldown": 1.16,
+   "mag": 7,
+   "reload": 2.27,
+   "range": 142,
+   "spread": 0.003,
+   "pellets": 1,
+   "penetrate": 3,
+   "velocity": 5580,
+   "noise": 1.08,
+   "kick": 0.96,
+   "flash_size": 0.95,
+   "cost": 13,
+   "traits": [
+    "marked"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "coast"
+   },
+   "description": "远距离命中标记目标，短时降低其速度。",
+   "loot": true,
+   "cooldown_skill": 15,
+   "rarity": "rare",
+   "tags": [
+    "狙击枪",
+    "海岸巡防"
+   ],
+   "ingredients": [
+    "wire*2"
+   ]
+  },
+  {
+   "id": "red_shift",
+   "name": "红移",
+   "template": "sniper",
+   "skin": "red_shift",
+   "damage": 142,
+   "cooldown": 1.82,
+   "mag": 4,
+   "reload": 3.04,
+   "range": 138,
+   "spread": 0.001,
+   "pellets": 1,
+   "penetrate": 4,
+   "velocity": 5350,
+   "noise": 1.49,
+   "kick": 1.28,
+   "flash_size": 1.43,
+   "cost": 18,
+   "traits": [
+    "elite"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "foundry"
+   },
+   "description": "命中精英时伤害更高，射击间隔较长。",
+   "loot": true,
+   "cooldown_skill": 15,
+   "rarity": "epic",
+   "tags": [
+    "狙击枪",
+    "熔炉救援"
+   ],
+   "ingredients": [
+    "alloy",
+    "shard"
+   ]
+  },
+  {
+   "id": "ridge_owl",
+   "name": "岭鸮",
+   "template": "sniper",
+   "skin": "ridge_owl",
+   "damage": 114,
+   "cooldown": 1.43,
+   "mag": 5,
+   "reload": 2.72,
+   "range": 150,
+   "spread": 0.004,
+   "pellets": 1,
+   "penetrate": 3,
+   "velocity": 5850,
+   "noise": 0.87,
+   "kick": 1.14,
+   "flash_size": 0.88,
+   "cost": 16,
+   "traits": [
+    "still_aim",
+    "recycle"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "forest"
+   },
+   "description": "静止时准星压住敌人提高伤害，击杀可返还备弹。",
+   "loot": true,
+   "cooldown_skill": 15,
+   "rarity": "rare",
+   "tags": [
+    "狙击枪",
+    "松林猎手"
+   ],
+   "ingredients": [
+    "board",
+    "fabric*2"
+   ]
+  },
+  {
+   "id": "null_star",
+   "name": "零星",
+   "template": "sniper",
+   "skin": "null_star",
+   "damage": 147,
+   "cooldown": 1.54,
+   "mag": 4,
+   "reload": 3.59,
+   "range": 155,
+   "spread": 0.002,
+   "pellets": 1,
+   "penetrate": 4,
+   "velocity": 6070,
+   "noise": 1.36,
+   "kick": 1.21,
+   "flash_size": 1.17,
+   "cost": 19,
+   "traits": [
+    "needle"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "prism"
+   },
+   "description": "首发具备额外穿透，换弹时间较长。",
+   "loot": true,
+   "cooldown_skill": 15,
+   "rarity": "epic",
+   "tags": [
+    "狙击枪",
+    "星夜棱镜"
+   ],
+   "ingredients": [
+    "alloy",
+    "board",
+    "shard"
+   ]
+  },
+  {
+   "id": "sea_fort",
+   "name": "海垒",
+   "template": "lmg",
+   "skin": "sea_fort",
+   "damage": 62,
+   "cooldown": 0.23,
+   "mag": 92,
+   "reload": 4.2,
+   "range": 69,
+   "spread": 0.059,
+   "pellets": 1,
+   "penetrate": 3,
+   "velocity": 3350,
+   "noise": 1.34,
+   "kick": 0.98,
+   "flash_size": 1.01,
+   "cost": 15,
+   "traits": [
+    "planted"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "coast"
+   },
+   "description": "站定射击时散布减小，适合据点防守。",
+   "loot": true,
+   "cooldown_skill": 18,
+   "rarity": "rare",
+   "tags": [
+    "重机枪",
+    "海岸巡防"
+   ],
+   "ingredients": [
+    "metal_scrap*2"
+   ]
+  },
+  {
+   "id": "forge_bell",
+   "name": "炉钟",
+   "template": "lmg",
+   "skin": "forge_bell",
+   "damage": 53,
+   "cooldown": 0.207,
+   "mag": 78,
+   "reload": 4.65,
+   "range": 57,
+   "spread": 0.065,
+   "pellets": 1,
+   "penetrate": 3,
+   "velocity": 3110,
+   "noise": 1.59,
+   "kick": 1.19,
+   "flash_size": 1.29,
+   "cost": 15,
+   "traits": [
+    "redline"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "foundry"
+   },
+   "description": "连续开火至弹量较低时提高射速。",
+   "loot": true,
+   "cooldown_skill": 18,
+   "rarity": "rare",
+   "tags": [
+    "重机枪",
+    "熔炉救援"
+   ],
+   "ingredients": [
+    "powder*2"
+   ]
+  },
+  {
+   "id": "moss_bear",
+   "name": "苔熊",
+   "template": "lmg",
+   "skin": "moss_bear",
+   "damage": 67,
+   "cooldown": 0.253,
+   "mag": 104,
+   "reload": 4.8,
+   "range": 62,
+   "spread": 0.047,
+   "pellets": 1,
+   "penetrate": 3,
+   "velocity": 3170,
+   "noise": 1.25,
+   "kick": 1.0,
+   "flash_size": 0.96,
+   "cost": 17,
+   "traits": [
+    "pin"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "forest"
+   },
+   "description": "压制精英时附带短时减速。",
+   "loot": true,
+   "cooldown_skill": 18,
+   "rarity": "epic",
+   "tags": [
+    "重机枪",
+    "松林猎手"
+   ],
+   "ingredients": [
+    "alloy*2",
+    "weave"
+   ]
+  },
+  {
+   "id": "night_array",
+   "name": "夜阵",
+   "template": "lmg",
+   "skin": "night_array",
+   "damage": 54,
+   "cooldown": 0.212,
+   "mag": 85,
+   "reload": 4.52,
+   "range": 66,
+   "spread": 0.053,
+   "pellets": 1,
+   "penetrate": 3,
+   "velocity": 3380,
+   "noise": 1.31,
+   "kick": 0.91,
+   "flash_size": 1.1,
+   "cost": 19,
+   "traits": [
+    "surge",
+    "matrix"
+   ],
+   "pool": "",
+   "attrs": {
+    "series": "prism"
+   },
+   "description": "启动技能后强化弹速与穿透，适合密集敌群。",
+   "loot": true,
+   "cooldown_skill": 18,
+   "rarity": "epic",
+   "tags": [
+    "重机枪",
+    "星夜棱镜"
+   ],
+   "ingredients": [
+    "alloy",
+    "board",
+    "shard*2"
+   ]
+  }
+ ],
+ "mods": [
+  {
+   "id": "brake",
+   "name": "制退器",
+   "cost": 5,
+   "icon_key": "brake",
+   "mount": "枪口",
+   "description": "散布 -23%，噪声 +19%。",
+   "tags": [
+    "枪口"
+   ],
+   "spread": -0.23,
+   "noise": 0.19
+  },
+  {
+   "id": "shroud",
+   "name": "导流罩",
+   "cost": 4,
+   "icon_key": "shroud",
+   "mount": "枪口",
+   "description": "噪声 -29%，弹速 -8%。",
+   "tags": [
+    "枪口"
+   ],
+   "noise": -0.29,
+   "velocity": -0.08
+  },
+  {
+   "id": "compensator",
+   "name": "补偿器",
+   "cost": 6,
+   "icon_key": "compensator",
+   "mount": "枪口",
+   "description": "射速 +8%，散布 -10%，伤害 -5%。",
+   "tags": [
+    "枪口"
+   ],
+   "rate": 0.08,
+   "spread": -0.1,
+   "damage": -0.05
+  },
+  {
+   "id": "blastcone",
+   "name": "扩散锥",
+   "cost": 7,
+   "icon_key": "blastcone",
+   "mount": "枪口",
+   "description": "伤害 +12%，散布 +26%。",
+   "tags": [
+    "枪口"
+   ],
+   "damage": 0.12,
+   "spread": 0.26
+  },
+  {
+   "id": "shortmag",
+   "name": "短弹匣",
+   "cost": 3,
+   "icon_key": "shortmag",
+   "mount": "供弹",
+   "description": "换弹速度 +35%，容量 -25%。",
+   "tags": [
+    "供弹"
+   ],
+   "mag": -0.25,
+   "reload": 0.35
+  },
+  {
+   "id": "drum",
+   "name": "弹鼓",
+   "cost": 7,
+   "icon_key": "drum",
+   "mount": "供弹",
+   "description": "容量 +75%，换弹速度 -23%。",
+   "tags": [
+    "供弹"
+   ],
+   "mag": 0.75,
+   "reload": -0.23
+  },
+  {
+   "id": "fastmag",
+   "name": "快拆匣",
+   "cost": 5,
+   "icon_key": "fastmag",
+   "mount": "供弹",
+   "description": "换弹速度 +19%，容量 -8%。",
+   "tags": [
+    "供弹"
+   ],
+   "mag": -0.08,
+   "reload": 0.19
+  },
+  {
+   "id": "boxmag",
+   "name": "弹链盒",
+   "cost": 8,
+   "icon_key": "boxmag",
+   "mount": "供弹",
+   "description": "容量翻倍，射速 -8%，换弹速度 -34%。",
+   "tags": [
+    "供弹"
+   ],
+   "mag": 1.0,
+   "rate": -0.08,
+   "reload": -0.34
+  },
+  {
+   "id": "grip",
+   "name": "握把",
+   "cost": 5,
+   "icon_key": "grip",
+   "mount": "下挂",
+   "description": "散布 -14%，换弹速度 -4%。",
+   "tags": [
+    "下挂"
+   ],
+   "spread": -0.14,
+   "reload": -0.04
+  },
+  {
+   "id": "bipod",
+   "name": "两脚架",
+   "cost": 7,
+   "icon_key": "bipod",
+   "mount": "下挂",
+   "description": "站稳后散布 -31%，换弹速度 -7%。",
+   "tags": [
+    "下挂"
+   ],
+   "traits": [
+    "brace"
+   ],
+   "reload": -0.07
+  },
+  {
+   "id": "stock",
+   "name": "枪托",
+   "cost": 5,
+   "icon_key": "stock",
+   "mount": "枪托",
+   "description": "弹速 +13%，射速 -3%。",
+   "tags": [
+    "枪托"
+   ],
+   "velocity": 0.13,
+   "rate": -0.03
+  },
+  {
+   "id": "pad",
+   "name": "缓冲垫",
+   "cost": 4,
+   "icon_key": "pad",
+   "mount": "枪托",
+   "description": "射速 +6%，弹速 -6%。",
+   "tags": [
+    "枪托"
+   ],
+   "rate": 0.06,
+   "velocity": -0.06
+  },
+  {
+   "id": "laser",
+   "name": "激光器",
+   "cost": 7,
+   "icon_key": "laser",
+   "mount": "侧轨",
+   "description": "准星压住敌人后 0.45 秒内散布 -38%，噪声 +6%。",
+   "tags": [
+    "侧轨"
+   ],
+   "traits": [
+    "focus"
+   ],
+   "noise": 0.06
+  },
+  {
+   "id": "regulator",
+   "name": "调节阀",
+   "cost": 6,
+   "icon_key": "regulator",
+   "mount": "机匣",
+   "description": "射速 +16%，伤害 -8%。",
+   "tags": [
+    "机匣"
+   ],
+   "rate": 0.16,
+   "damage": -0.08
+  },
+  {
+   "id": "cooler",
+   "name": "散热片",
+   "cost": 6,
+   "icon_key": "cooler",
+   "mount": "机匣",
+   "description": "每连续射击 5 发，射速叠加 2%，最多 5 层。",
+   "tags": [
+    "机匣"
+   ],
+   "traits": [
+    "vent"
+   ]
+  },
+  {
+   "id": "coil",
+   "name": "加速线圈",
+   "cost": 8,
+   "icon_key": "coil",
+   "mount": "机匣",
+   "description": "弹速 +29%，换弹速度 -9%。",
+   "tags": [
+    "机匣"
+   ],
+   "velocity": 0.29,
+   "reload": -0.09
+  }
+ ],
+ "scopes": [
+  {
+   "id": "field",
+   "name": "战术镜",
+   "cost": 5,
+   "zoom": 1.25,
+   "reach": 0.09,
+   "traits": [
+    "brace"
+   ],
+   "description": "站定时散布 -31%。",
+   "icon_key": "field"
+  },
+  {
+   "id": "thermal",
+   "name": "热成像",
+   "cost": 9,
+   "zoom": 2,
+   "reach": 0.11,
+   "traits": [
+    "optic"
+   ],
+   "description": "准星压住精英时增伤 8%。",
+   "icon_key": "thermal"
+  },
+  {
+   "id": "reflex",
+   "name": "全息镜",
+   "cost": 5,
+   "zoom": 0.68,
+   "reach": 0.045,
+   "traits": [
+    "skate"
+   ],
+   "description": "移动时散布 -44%。",
+   "icon_key": "reflex"
+  },
+  {
+   "id": "rangefinder",
+   "name": "测距镜",
+   "cost": 9,
+   "zoom": 3.5,
+   "reach": 0.215,
+   "traits": [
+    "distant"
+   ],
+   "description": "准星压住 550 单位外的怪物时增伤 9%。",
+   "icon_key": "rangefinder"
+  }
+ ],
+ "ammo": [
+  {
+   "trail_color": "#75BCFF",
+   "trail_length": 1.58,
+   "trail_width": 0.78,
+   "id": "fast",
+   "name": "高速弹",
+   "style": 0,
+   "speed": 1.43,
+   "damage": 0.94,
+   "traits": [],
+   "description": "弹速 +43%，伤害 -6%。",
+   "icon_key": "fast"
+  },
+  {
+   "trail_color": "#C698FF",
+   "trail_length": 0.95,
+   "trail_width": 1.12,
+   "id": "glass",
+   "name": "破甲弹",
+   "style": 1,
+   "speed": 1.08,
+   "damage": 0.93,
+   "traits": [
+    "breach"
+   ],
+   "description": "穿甲弹，额外对精英增伤 19%。",
+   "icon_key": "glass"
+  },
+  {
+   "trail_color": "#54F6DB",
+   "trail_length": 0.88,
+   "trail_width": 1.2,
+   "id": "frost",
+   "name": "寒霜弹",
+   "style": 0,
+   "speed": 0.87,
+   "damage": 0.92,
+   "traits": [
+    "frost"
+   ],
+   "description": "命中有 30% 概率短暂减速。",
+   "icon_key": "frost"
+  },
+  {
+   "trail_color": "#FF4854",
+   "trail_length": 1.83,
+   "trail_width": 0.86,
+   "id": "tracer",
+   "name": "曳光弹",
+   "style": 2,
+   "speed": 0.97,
+   "damage": 0.9,
+   "traits": [
+    "track"
+   ],
+   "description": "燃烧弹，命中后散布短暂降低 22%。",
+   "icon_key": "tracer"
+  }
+ ],
+ "slots": [
+  "备用槽"
+ ],
+ "traits": [
+  {
+   "id": "prime",
+   "name": "首发校正",
+   "trigger": "shot",
+   "condition": "first",
+   "effect": "spread",
+   "amount": -0.9
+  },
+  {
+   "id": "last",
+   "name": "终弹重击",
+   "trigger": "shot",
+   "condition": "last",
+   "effect": "damage",
+   "amount": 0.78
+  },
+  {
+   "id": "planted",
+   "name": "架稳",
+   "trigger": "shot",
+   "condition": "still",
+   "effect": "spread",
+   "amount": -0.52
+  },
+  {
+   "id": "wind",
+   "name": "轻息",
+   "trigger": "kill",
+   "condition": "always",
+   "effect": "stamina",
+   "amount": 4,
+   "interval": 0.35
+  },
+  {
+   "id": "focus",
+   "name": "聚焦",
+   "trigger": "shot",
+   "condition": "aim",
+   "effect": "spread",
+   "amount": -0.38,
+   "duration": 0.45
+  },
+  {
+   "id": "skate",
+   "name": "滑步压枪",
+   "trigger": "shot",
+   "condition": "moving",
+   "effect": "spread",
+   "amount": -0.44
+  },
+  {
+   "id": "first_burst",
+   "name": "起射加速",
+   "trigger": "shot",
+   "condition": "first",
+   "effect": "rate",
+   "amount": 0.28,
+   "duration": 0.49
+  },
+  {
+   "id": "ignition",
+   "name": "引火",
+   "trigger": "hit",
+   "condition": "near",
+   "effect": "burn",
+   "amount": 1.8,
+   "threshold": 198,
+   "chance": 0.23
+  },
+  {
+   "id": "drum_rush",
+   "name": "持续压制",
+   "trigger": "shot",
+   "condition": "always",
+   "effect": "spread",
+   "amount": -0.05,
+   "every": 6,
+   "duration": 0.6,
+   "stacks": 4
+  },
+  {
+   "id": "draw",
+   "name": "快速出枪",
+   "trigger": "equip",
+   "condition": "always",
+   "effect": "rate",
+   "amount": 0.32,
+   "duration": 1.2,
+   "interval": 5
+  },
+  {
+   "id": "slag",
+   "name": "灼渣",
+   "trigger": "hit",
+   "condition": "near",
+   "effect": "burn",
+   "amount": 2.7,
+   "threshold": 145,
+   "chance": 0.4
+  },
+  {
+   "id": "crown",
+   "name": "鹿角齐射",
+   "trigger": "shot",
+   "condition": "first",
+   "effect": "pellets",
+   "amount": 3
+  },
+  {
+   "id": "wander",
+   "name": "游移",
+   "trigger": "shot",
+   "condition": "moving",
+   "effect": "spread",
+   "amount": 0.25
+  },
+  {
+   "id": "anchor",
+   "name": "锚定穿透",
+   "trigger": "shot",
+   "condition": "still",
+   "effect": "pierce",
+   "amount": 1,
+   "also": "aim"
+  },
+  {
+   "id": "reset",
+   "name": "推膛抢攻",
+   "trigger": "reload",
+   "condition": "always",
+   "effect": "rate",
+   "amount": 0.21,
+   "duration": 1.45,
+   "interval": 3.0
+  },
+  {
+   "id": "thorns",
+   "name": "连破",
+   "trigger": "kill",
+   "condition": "always",
+   "effect": "damage",
+   "amount": 0.06,
+   "duration": 2.8,
+   "stacks": 4,
+   "scale_field": "chain_bonus",
+   "description": "击杀叠层，刷新持续时间。每层采用武器上的连破每层伤害。"
+  },
+  {
+   "id": "surge",
+   "name": "脉冲加速",
+   "trigger": "shot",
+   "condition": "buff",
+   "effect": "velocity",
+   "amount": 0.56
+  },
+  {
+   "id": "phase",
+   "name": "相位贯穿",
+   "trigger": "shot",
+   "condition": "buff",
+   "effect": "pierce",
+   "amount": 1
+  },
+  {
+   "id": "marked",
+   "name": "远距牵制",
+   "trigger": "hit",
+   "condition": "far",
+   "effect": "slow",
+   "amount": 2.4,
+   "threshold": 415
+  },
+  {
+   "id": "elite",
+   "name": "精英猎杀",
+   "trigger": "contact",
+   "condition": "elite",
+   "effect": "impact_damage",
+   "amount": 0.39
+  },
+  {
+   "id": "still_aim",
+   "name": "屏息",
+   "trigger": "shot",
+   "condition": "still",
+   "effect": "damage",
+   "amount": 0.23,
+   "also": "aim"
+  },
+  {
+   "id": "recycle",
+   "name": "回收弹壳",
+   "trigger": "kill",
+   "condition": "always",
+   "effect": "surplus",
+   "amount": 1,
+   "every": 2,
+   "attrs": {
+    "refund_cap": 1
+   }
+  },
+  {
+   "id": "needle",
+   "name": "穿星",
+   "trigger": "shot",
+   "condition": "first",
+   "effect": "pierce",
+   "amount": 3
+  },
+  {
+   "id": "redline",
+   "name": "临界转速",
+   "trigger": "shot",
+   "condition": "low_ammo",
+   "effect": "rate",
+   "amount": 0.31,
+   "threshold": 0.31
+  },
+  {
+   "id": "pin",
+   "name": "拦截",
+   "trigger": "hit",
+   "condition": "elite",
+   "effect": "slow",
+   "amount": 1.2,
+   "interval": 0.65
+  },
+  {
+   "id": "matrix",
+   "name": "列阵",
+   "trigger": "skill",
+   "condition": "always",
+   "effect": "pierce",
+   "amount": 2,
+   "duration": 4.0
+  },
+  {
+   "id": "escape",
+   "name": "脱险",
+   "trigger": "hurt",
+   "condition": "low_hp",
+   "effect": "stamina",
+   "amount": 9,
+   "threshold": 0.35,
+   "interval": 12.0
+  },
+  {
+   "id": "plate_return",
+   "name": "卸力",
+   "trigger": "hurt",
+   "condition": "always",
+   "effect": "armor",
+   "amount": 4,
+   "interval": 8
+  },
+  {
+   "id": "sharpen",
+   "name": "速装",
+   "trigger": "kill",
+   "condition": "always",
+   "effect": "reload_speed",
+   "amount": 0.15,
+   "duration": 2.6
+  },
+  {
+   "id": "twist",
+   "name": "战术回转",
+   "trigger": "kill",
+   "condition": "always",
+   "effect": "cooldown",
+   "amount": 0.4,
+   "interval": 0.9
+  },
+  {
+   "id": "charge",
+   "name": "蓄能",
+   "trigger": "kill",
+   "condition": "always",
+   "effect": "energy",
+   "amount": 1,
+   "every": 4
+  },
+  {
+   "id": "brace",
+   "name": "撑地",
+   "trigger": "shot",
+   "condition": "still",
+   "effect": "spread",
+   "amount": -0.31
+  },
+  {
+   "id": "vent",
+   "name": "排热",
+   "trigger": "shot",
+   "condition": "always",
+   "effect": "rate",
+   "amount": 0.02,
+   "every": 5,
+   "stacks": 5,
+   "duration": 0.85
+  },
+  {
+   "id": "optic",
+   "name": "弱点描摹",
+   "trigger": "contact",
+   "condition": "elite",
+   "effect": "impact_damage",
+   "amount": 0.08,
+   "also": "aim"
+  },
+  {
+   "id": "distant",
+   "name": "远焦",
+   "trigger": "contact",
+   "condition": "far",
+   "effect": "impact_damage",
+   "amount": 0.09,
+   "threshold": 550,
+   "also": "aim"
+  },
+  {
+   "id": "frost",
+   "name": "霜冻",
+   "trigger": "hit",
+   "condition": "always",
+   "effect": "slow",
+   "amount": 0.88,
+   "chance": 0.3
+  },
+  {
+   "id": "track",
+   "name": "追踪射线",
+   "trigger": "hit",
+   "condition": "always",
+   "effect": "spread",
+   "amount": -0.22,
+   "duration": 0.85
+  },
+  {
+   "id": "breach",
+   "name": "破甲",
+   "trigger": "contact",
+   "condition": "elite",
+   "effect": "impact_damage",
+   "amount": 0.19
+  }
+ ],
+ "items": [
+  {
+   "id": "gauze",
+   "name": "绷带",
+   "icon_key": "gauze",
+   "icon": 28,
+   "stack": 6,
+   "sell": 2,
+   "crate": true,
+   "effect": "heal",
+   "power": 12,
+   "tags": [
+    "医疗"
+   ],
+   "rarity": "common",
+   "description": "使用后治疗 +12。",
+   "buy": 24,
+   "lockout": 1.2
+  },
+  {
+   "id": "suture",
+   "name": "缝合包",
+   "icon_key": "suture",
+   "icon": 28,
+   "stack": 3,
+   "sell": 6,
+   "crate": true,
+   "effect": "heal",
+   "power": 27,
+   "tags": [
+    "医疗"
+   ],
+   "rarity": "fine",
+   "description": "使用后治疗 +27。",
+   "buy": 36,
+   "lockout": 4,
+   "after": "heal",
+   "after_power": 8,
+   "duration": 4
+  },
+  {
+   "id": "splint",
+   "name": "夹板",
+   "icon_key": "splint",
+   "icon": 28,
+   "stack": 5,
+   "sell": 4,
+   "crate": true,
+   "effect": "heal",
+   "power": 17,
+   "tags": [
+    "医疗"
+   ],
+   "rarity": "common",
+   "description": "使用后治疗 +17。",
+   "buy": 40,
+   "lockout": 1.6
+  },
+  {
+   "id": "trauma",
+   "name": "创伤箱",
+   "icon_key": "trauma",
+   "icon": 28,
+   "stack": 1,
+   "sell": 18,
+   "crate": true,
+   "effect": "heal",
+   "power": 68,
+   "tags": [
+    "医疗"
+   ],
+   "rarity": "rare",
+   "description": "使用后治疗 +68。",
+   "lockout": 6
+  },
+  {
+   "id": "water",
+   "name": "净水",
+   "icon_key": "water",
+   "icon": 28,
+   "stack": 9,
+   "sell": 1,
+   "crate": true,
+   "effect": "food",
+   "power": 9,
+   "tags": [
+    "口粮"
+   ],
+   "rarity": "common",
+   "description": "使用后进食 +9。",
+   "buy": 18,
+   "lockout": 2,
+   "after": "stamina",
+   "after_power": 9,
+   "duration": 3
+  },
+  {
+   "id": "beef",
+   "name": "炖肉罐头",
+   "icon_key": "beef",
+   "icon": 28,
+   "stack": 3,
+   "sell": 6,
+   "crate": true,
+   "effect": "food",
+   "power": 43,
+   "tags": [
+    "口粮"
+   ],
+   "rarity": "fine",
+   "description": "使用后进食 +43。",
+   "buy": 36,
+   "lockout": 1.2
+  },
+  {
+   "id": "rice",
+   "name": "饭团",
+   "icon_key": "rice",
+   "icon": 28,
+   "stack": 5,
+   "sell": 3,
+   "crate": true,
+   "effect": "food",
+   "power": 23,
+   "tags": [
+    "口粮"
+   ],
+   "rarity": "common",
+   "description": "使用后进食 +23。",
+   "buy": 30,
+   "lockout": 1.2
+  },
+  {
+   "id": "chocolate",
+   "name": "巧克力",
+   "icon_key": "chocolate",
+   "icon": 28,
+   "stack": 8,
+   "sell": 2,
+   "crate": true,
+   "effect": "food",
+   "power": 15,
+   "tags": [
+    "口粮"
+   ],
+   "rarity": "common",
+   "description": "使用后进食 +15。",
+   "buy": 32,
+   "lockout": 1.2
+  },
+  {
+   "id": "peach",
+   "name": "蜜桃罐头",
+   "icon_key": "peach",
+   "icon": 28,
+   "stack": 3,
+   "sell": 4,
+   "crate": true,
+   "effect": "food",
+   "power": 31,
+   "tags": [
+    "口粮"
+   ],
+   "rarity": "common",
+   "description": "使用后进食 +31。",
+   "buy": 24,
+   "lockout": 3,
+   "after": "stamina",
+   "after_power": 14,
+   "duration": 4
+  },
+  {
+   "id": "cracker",
+   "name": "苏打饼",
+   "icon_key": "cracker",
+   "icon": 28,
+   "stack": 7,
+   "sell": 2,
+   "crate": true,
+   "effect": "food",
+   "power": 14,
+   "tags": [
+    "口粮"
+   ],
+   "rarity": "common",
+   "description": "使用后进食 +14。",
+   "buy": 28,
+   "lockout": 1.2
+  },
+  {
+   "id": "drymeal",
+   "name": "行军餐",
+   "icon_key": "drymeal",
+   "icon": 28,
+   "stack": 2,
+   "sell": 10,
+   "crate": true,
+   "effect": "food",
+   "power": 62,
+   "tags": [
+    "口粮"
+   ],
+   "rarity": "fine",
+   "description": "使用后进食 +62。",
+   "buy": 40,
+   "lockout": 6,
+   "after": "food",
+   "after_power": 10,
+   "duration": 8
+  },
+  {
+   "id": "noodle",
+   "name": "杯面",
+   "icon_key": "noodle",
+   "icon": 28,
+   "stack": 4,
+   "sell": 4,
+   "crate": true,
+   "effect": "food",
+   "power": 26,
+   "tags": [
+    "口粮"
+   ],
+   "rarity": "common",
+   "description": "使用后进食 +26。",
+   "buy": 32,
+   "lockout": 1.2
+  },
+  {
+   "id": "boost",
+   "name": "运动饮料",
+   "icon_key": "boost",
+   "icon": 28,
+   "stack": 4,
+   "sell": 6,
+   "crate": true,
+   "effect": "stamina",
+   "power": 38,
+   "tags": [
+    "耐力"
+   ],
+   "rarity": "fine",
+   "description": "使用后体力 +38。",
+   "buy": 48,
+   "lockout": 4,
+   "after": "stamina",
+   "after_power": 12,
+   "duration": 4
+  },
+  {
+   "id": "coffee",
+   "name": "浓缩咖啡",
+   "icon_key": "coffee",
+   "icon": 28,
+   "stack": 5,
+   "sell": 4,
+   "crate": true,
+   "effect": "stamina",
+   "power": 28,
+   "tags": [
+    "耐力"
+   ],
+   "rarity": "common",
+   "description": "使用后体力 +28。",
+   "buy": 40,
+   "lockout": 7,
+   "after": "stamina",
+   "after_power": 32,
+   "duration": 8
+  },
+  {
+   "id": "salt",
+   "name": "补液盐",
+   "icon_key": "salt",
+   "icon": 28,
+   "stack": 2,
+   "sell": 8,
+   "crate": true,
+   "effect": "stamina",
+   "power": 57,
+   "tags": [
+    "耐力"
+   ],
+   "rarity": "fine",
+   "description": "使用后体力 +57。",
+   "buy": 32,
+   "lockout": 4,
+   "after": "food",
+   "after_power": 6,
+   "duration": 3
+  },
+  {
+   "id": "mint",
+   "name": "薄荷糖",
+   "icon_key": "mint",
+   "icon": 28,
+   "stack": 10,
+   "sell": 2,
+   "crate": true,
+   "effect": "stamina",
+   "power": 12,
+   "tags": [
+    "耐力"
+   ],
+   "rarity": "common",
+   "description": "使用后体力 +12。",
+   "buy": 40,
+   "lockout": 1.5,
+   "after": "stamina",
+   "after_power": 6,
+   "duration": 2
+  },
+  {
+   "id": "filter",
+   "name": "滤芯",
+   "icon_key": "filter",
+   "icon": 28,
+   "stack": 6,
+   "sell": 4,
+   "crate": true,
+   "effect": "serum",
+   "power": 14,
+   "tags": [
+    "净化"
+   ],
+   "rarity": "common",
+   "description": "使用后降低感染 +14。",
+   "buy": 48,
+   "lockout": 2
+  },
+  {
+   "id": "capsule",
+   "name": "抑制胶囊",
+   "icon_key": "capsule",
+   "icon": 28,
+   "stack": 4,
+   "sell": 7,
+   "crate": true,
+   "effect": "serum",
+   "power": 25,
+   "tags": [
+    "净化"
+   ],
+   "rarity": "fine",
+   "description": "使用后降低感染 +25。",
+   "buy": 56,
+   "lockout": 2.8
+  },
+  {
+   "id": "saline",
+   "name": "输液袋",
+   "icon_key": "saline",
+   "icon": 28,
+   "stack": 3,
+   "sell": 8,
+   "crate": true,
+   "effect": "serum",
+   "power": 32,
+   "tags": [
+    "净化"
+   ],
+   "rarity": "fine",
+   "description": "使用后降低感染 +32。",
+   "buy": 48,
+   "lockout": 5,
+   "after": "heal",
+   "after_power": 12,
+   "duration": 6
+  },
+  {
+   "id": "purifier",
+   "name": "净化喷雾",
+   "icon_key": "purifier",
+   "icon": 28,
+   "stack": 1,
+   "sell": 15,
+   "crate": true,
+   "effect": "serum",
+   "power": 65,
+   "tags": [
+    "净化"
+   ],
+   "rarity": "rare",
+   "description": "使用后降低感染 +65。",
+   "lockout": 6
+  },
+  {
+   "id": "wire",
+   "name": "铜线",
+   "icon_key": "wire",
+   "icon": 28,
+   "stack": 9,
+   "sell": 1,
+   "crate": true,
+   "effect": "parts",
+   "power": 2,
+   "tags": [
+    "零件"
+   ],
+   "rarity": "common",
+   "description": "使用后拆解为材料 +2。",
+   "buy": 18
+  },
+  {
+   "id": "fuse",
+   "name": "熔断器",
+   "icon_key": "fuse",
+   "icon": 28,
+   "stack": 6,
+   "sell": 3,
+   "crate": true,
+   "effect": "parts",
+   "power": 4,
+   "tags": [
+    "零件"
+   ],
+   "rarity": "common",
+   "description": "使用后拆解为材料 +4。",
+   "buy": 36
+  },
+  {
+   "id": "board",
+   "name": "电路板",
+   "icon_key": "board",
+   "icon": 28,
+   "stack": 3,
+   "sell": 7,
+   "crate": true,
+   "effect": "parts",
+   "power": 9,
+   "tags": [
+    "加工材料"
+   ],
+   "rarity": "fine",
+   "description": "使用后拆解为材料 +9。",
+   "buy": 42
+  },
+  {
+   "id": "repair",
+   "name": "修械箱",
+   "icon_key": "repair",
+   "icon": 28,
+   "stack": 1,
+   "sell": 12,
+   "crate": true,
+   "effect": "parts",
+   "power": 17,
+   "tags": [
+    "零件"
+   ],
+   "rarity": "rare",
+   "description": "使用后拆解为材料 +17。"
+  },
+  {
+   "id": "cells",
+   "name": "电池",
+   "icon_key": "cells",
+   "icon": 28,
+   "stack": 8,
+   "sell": 3,
+   "crate": true,
+   "effect": "energy",
+   "power": 8,
+   "tags": [
+    "异能"
+   ],
+   "rarity": "common",
+   "description": "使用后补充能量 +8。",
+   "buy": 48
+  },
+  {
+   "id": "battery",
+   "name": "蓄能箱",
+   "icon_key": "battery",
+   "icon": 28,
+   "stack": 1,
+   "sell": 15,
+   "crate": true,
+   "effect": "energy",
+   "power": 45,
+   "tags": [
+    "异能"
+   ],
+   "rarity": "rare",
+   "description": "使用后补充能量 +45。"
+  },
+  {
+   "id": "diesel",
+   "name": "柴油",
+   "icon_key": "diesel",
+   "icon": 28,
+   "stack": 2,
+   "sell": 7,
+   "crate": true,
+   "effect": "fuel",
+   "power": 38,
+   "tags": [
+    "燃油"
+   ],
+   "rarity": "fine",
+   "description": "使用后补充燃料 +38。",
+   "buy": 28
+  },
+  {
+   "id": "gas",
+   "name": "气罐",
+   "icon_key": "gas",
+   "icon": 28,
+   "stack": 4,
+   "sell": 4,
+   "crate": true,
+   "effect": "fuel",
+   "power": 19,
+   "tags": [
+    "燃油"
+   ],
+   "rarity": "common",
+   "description": "使用后补充燃料 +19。",
+   "buy": 32
+  },
+  {
+   "id": "oil",
+   "name": "机油",
+   "icon_key": "oil",
+   "icon": 28,
+   "stack": 6,
+   "sell": 3,
+   "crate": true,
+   "effect": "fuel",
+   "power": 12,
+   "tags": [
+    "燃油"
+   ],
+   "rarity": "common",
+   "description": "使用后补充燃料 +12。",
+   "buy": 36
+  },
+  {
+   "id": "plate",
+   "name": "陶瓷片",
+   "icon_key": "plate",
+   "icon": 28,
+   "stack": 2,
+   "sell": 8,
+   "crate": true,
+   "effect": "armor",
+   "power": 40,
+   "tags": [
+    "装甲"
+   ],
+   "rarity": "fine",
+   "description": "使用后修补护甲 +40。",
+   "buy": 32,
+   "lockout": 3
+  },
+  {
+   "id": "lining",
+   "name": "甲衬",
+   "icon_key": "lining",
+   "icon": 28,
+   "stack": 5,
+   "sell": 4,
+   "crate": true,
+   "effect": "armor",
+   "power": 18,
+   "tags": [
+    "装甲"
+   ],
+   "rarity": "common",
+   "description": "使用后修补护甲 +18。",
+   "buy": 40,
+   "lockout": 1.2
+  },
+  {
+   "id": "fragpack",
+   "name": "雷包",
+   "icon_key": "fragpack",
+   "icon": 28,
+   "stack": 2,
+   "sell": 9,
+   "crate": true,
+   "effect": "grenades",
+   "power": 3,
+   "tags": [
+    "弹药"
+   ],
+   "rarity": "fine",
+   "description": "使用后补充手雷 +3。",
+   "buy": 36
+  },
+  {
+   "id": "shellpack",
+   "name": "炮弹箱",
+   "icon_key": "shellpack",
+   "icon": 28,
+   "stack": 2,
+   "sell": 12,
+   "crate": true,
+   "effect": "shells",
+   "power": 6,
+   "tags": [
+    "弹药"
+   ],
+   "rarity": "rare",
+   "description": "使用后补充炮弹 +6。"
+  },
+  {
+   "id": "wallet",
+   "name": "钱包",
+   "icon_key": "wallet",
+   "icon": 28,
+   "stack": 2,
+   "sell": 8,
+   "crate": true,
+   "effect": "cash",
+   "power": 36,
+   "tags": [
+    "贵重"
+   ],
+   "rarity": "fine",
+   "description": "使用后兑换现金 +36。"
+  },
+  {
+   "id": "coin",
+   "name": "纪念币",
+   "icon_key": "coin",
+   "icon": 28,
+   "stack": 4,
+   "sell": 5,
+   "crate": true,
+   "effect": "cash",
+   "power": 20,
+   "tags": [
+    "贵重"
+   ],
+   "rarity": "common",
+   "description": "使用后兑换现金 +20。"
+  },
+  {
+   "id": "memory",
+   "name": "存储片",
+   "icon_key": "memory",
+   "icon": 28,
+   "stack": 1,
+   "sell": 20,
+   "crate": true,
+   "effect": "cash",
+   "power": 75,
+   "tags": [
+    "贵重"
+   ],
+   "rarity": "fine",
+   "description": "使用后兑换现金 +75。"
+  },
+  {
+   "id": "boots",
+   "name": "轻便靴",
+   "slot": "feet",
+   "effect": "gear",
+   "icon_key": "boots",
+   "icon": 41,
+   "stack": 1,
+   "sell": 14,
+   "crate": true,
+   "description": "移速 +8%，减伤降低 3%。",
+   "rarity": "fine",
+   "tags": [
+    "装备",
+    "脚部"
+   ],
+   "speed": 0.08,
+   "armor": -0.03,
+   "buy": 42,
+   "salvage": 2
+  },
+  {
+   "id": "vest",
+   "name": "纤维护甲",
+   "slot": "chest",
+   "effect": "gear",
+   "icon_key": "vest",
+   "icon": 41,
+   "stack": 1,
+   "sell": 25,
+   "crate": true,
+   "description": "减伤 +9%，移速 -2%。",
+   "rarity": "rare",
+   "tags": [
+    "装备",
+    "躯干"
+   ],
+   "armor": 0.09,
+   "speed": -0.02,
+   "salvage": 3
+  },
+  {
+   "id": "helmet",
+   "name": "头盔",
+   "slot": "head",
+   "effect": "gear",
+   "icon_key": "helmet",
+   "icon": 41,
+   "stack": 1,
+   "sell": 12,
+   "crate": true,
+   "description": "减伤 +5%，移速 -1%。",
+   "rarity": "fine",
+   "tags": [
+    "装备",
+    "头部"
+   ],
+   "armor": 0.05,
+   "speed": -0.01,
+   "buy": 36,
+   "salvage": 2
+  },
+  {
+   "id": "mask",
+   "name": "呼吸面罩",
+   "slot": "face",
+   "effect": "gear",
+   "icon_key": "mask",
+   "icon": 41,
+   "stack": 1,
+   "sell": 16,
+   "crate": true,
+   "description": "低生命受击后恢复 9 点体力，冷却 12 秒。",
+   "rarity": "fine",
+   "tags": [
+    "装备",
+    "面部"
+   ],
+   "traits": [
+    "escape"
+   ],
+   "buy": 48,
+   "salvage": 2
+  },
+  {
+   "id": "gloves",
+   "name": "战术手套",
+   "slot": "hands",
+   "effect": "gear",
+   "icon_key": "gloves",
+   "icon": 41,
+   "stack": 1,
+   "sell": 13,
+   "crate": true,
+   "description": "击杀后短时间内换弹速度 +15%。",
+   "rarity": "fine",
+   "tags": [
+    "装备",
+    "手部"
+   ],
+   "traits": [
+    "sharpen"
+   ],
+   "buy": 39,
+   "salvage": 2
+  },
+  {
+   "id": "pack",
+   "name": "远足背包",
+   "slot": "back",
+   "effect": "gear",
+   "icon_key": "pack",
+   "icon": 41,
+   "stack": 1,
+   "sell": 16,
+   "crate": true,
+   "description": "击杀四个目标恢复 1 异能，移速 -2%。",
+   "rarity": "fine",
+   "tags": [
+    "装备",
+    "背部"
+   ],
+   "speed": -0.02,
+   "traits": [
+    "charge"
+   ],
+   "buy": 48,
+   "salvage": 3
+  },
+  {
+   "id": "heavy_vest",
+   "name": "重甲",
+   "slot": "chest",
+   "effect": "gear",
+   "icon_key": "heavy_vest",
+   "icon": 41,
+   "stack": 1,
+   "sell": 38,
+   "crate": true,
+   "description": "减伤 +19%，移速 -11%，受击时周期性回甲。",
+   "rarity": "rare",
+   "tags": [
+    "装备",
+    "躯干"
+   ],
+   "armor": 0.19,
+   "speed": -0.11,
+   "traits": [
+    "plate_return"
+   ],
+   "salvage": 5
+  },
+  {
+   "id": "pads",
+   "name": "护膝",
+   "slot": "legs",
+   "effect": "gear",
+   "icon_key": "pads",
+   "icon": 41,
+   "stack": 1,
+   "sell": 11,
+   "crate": true,
+   "description": "减伤 +3%，静止时散布 -31%。",
+   "rarity": "fine",
+   "tags": [
+    "装备",
+    "腿部"
+   ],
+   "armor": 0.03,
+   "traits": [
+    "brace"
+   ],
+   "buy": 33,
+   "salvage": 2
+  },
+  {
+   "id": "belt",
+   "name": "战术带",
+   "slot": "waist",
+   "effect": "gear",
+   "icon_key": "belt",
+   "icon": 41,
+   "stack": 1,
+   "sell": 17,
+   "crate": true,
+   "description": "伤害 +5%，移速 -2%。",
+   "rarity": "fine",
+   "tags": [
+    "装备",
+    "腰部"
+   ],
+   "damage": 0.05,
+   "speed": -0.02,
+   "buy": 51,
+   "salvage": 2
+  },
+  {
+   "id": "snowboots",
+   "name": "防滑靴",
+   "slot": "feet",
+   "effect": "gear",
+   "icon_key": "snowboots",
+   "icon": 41,
+   "stack": 1,
+   "sell": 17,
+   "crate": true,
+   "description": "减伤 +3%，移动射击更精准。",
+   "rarity": "rare",
+   "tags": [
+    "装备",
+    "脚部"
+   ],
+   "armor": 0.03,
+   "traits": [
+    "skate"
+   ],
+   "buy": 51,
+   "salvage": 2
+  },
+  {
+   "id": "watch",
+   "name": "手表",
+   "slot": "wrist",
+   "effect": "gear",
+   "icon_key": "watch",
+   "icon": 41,
+   "stack": 1,
+   "sell": 18,
+   "crate": true,
+   "description": "击杀可缩短武器技能冷却 0.4 秒。",
+   "rarity": "rare",
+   "tags": [
+    "装备",
+    "腕部"
+   ],
+   "traits": [
+    "twist"
+   ],
+   "buy": 54,
+   "salvage": 2
+  },
+  {
+   "id": "pendant",
+   "name": "护符",
+   "slot": "neck",
+   "effect": "gear",
+   "icon_key": "pendant",
+   "icon": 41,
+   "stack": 1,
+   "sell": 24,
+   "crate": true,
+   "description": "伤害 +8%，减伤降低 5%。",
+   "rarity": "rare",
+   "tags": [
+    "装备",
+    "颈部"
+   ],
+   "damage": 0.08,
+   "armor": -0.05,
+   "salvage": 3
+  },
+  {
+   "id": "metal_scrap",
+   "name": "废金属",
+   "stack": 9,
+   "sell": 1,
+   "crate": true,
+   "effect": "",
+   "icon_key": "metal_scrap",
+   "tags": [
+    "基础原料"
+   ],
+   "rarity": "common",
+   "description": "防线修复和锻造用的板料。可回收 1 份制造材料。",
+   "salvage": 1,
+   "buy": 22
+  },
+  {
+   "id": "fabric",
+   "name": "织物",
+   "stack": 8,
+   "sell": 1,
+   "crate": true,
+   "effect": "",
+   "icon_key": "fabric",
+   "tags": [
+    "基础原料"
+   ],
+   "rarity": "common",
+   "description": "衣物与帐篷留下的粗布，可做防护纤维、敷料或背包。",
+   "salvage": 1,
+   "buy": 20
+  },
+  {
+   "id": "resin",
+   "name": "工业树脂",
+   "stack": 5,
+   "sell": 3,
+   "crate": true,
+   "effect": "",
+   "icon_key": "resin",
+   "tags": [
+    "基础原料"
+   ],
+   "rarity": "common",
+   "description": "绝缘与黏合材料，可造护具和供弹元件。",
+   "salvage": 1,
+   "buy": 39
+  },
+  {
+   "id": "alcohol",
+   "name": "医用酒精",
+   "stack": 5,
+   "sell": 3,
+   "crate": true,
+   "effect": "",
+   "icon_key": "alcohol",
+   "tags": [
+    "基础原料"
+   ],
+   "rarity": "common",
+   "description": "用于器械消毒、提取药草有效成分。",
+   "salvage": 1,
+   "buy": 40
+  },
+  {
+   "id": "herb",
+   "name": "药草",
+   "stack": 6,
+   "sell": 2,
+   "crate": true,
+   "effect": "",
+   "icon_key": "herb",
+   "tags": [
+    "基础原料"
+   ],
+   "rarity": "common",
+   "description": "要尽早分拣，适合配制药膏、净化剂与急救用品。",
+   "salvage": 1,
+   "buy": 32
+  },
+  {
+   "id": "grain",
+   "name": "谷物",
+   "stack": 8,
+   "sell": 1,
+   "crate": true,
+   "effect": "",
+   "icon_key": "grain",
+   "tags": [
+    "基础原料"
+   ],
+   "rarity": "common",
+   "description": "耐储存的主食原料，适合制作饭团和压缩口粮。",
+   "salvage": 1,
+   "buy": 20
+  },
+  {
+   "id": "powder",
+   "name": "发射药",
+   "stack": 4,
+   "sell": 4,
+   "crate": true,
+   "effect": "",
+   "icon_key": "powder",
+   "tags": [
+    "基础原料"
+   ],
+   "rarity": "common",
+   "description": "弹药与支援武器的消耗原料。",
+   "salvage": 2,
+   "buy": 46
+  },
+  {
+   "id": "shard",
+   "name": "异界碎晶",
+   "stack": 3,
+   "sell": 7,
+   "crate": true,
+   "effect": "",
+   "icon_key": "shard",
+   "tags": [
+    "基础原料"
+   ],
+   "rarity": "rare",
+   "description": "来自能量点的实体碎晶。保留用于高阶装备和异界武器，不能替代能量球。",
+   "salvage": 3
+  },
+  {
+   "id": "alloy",
+   "name": "合金板",
+   "stack": 4,
+   "sell": 5,
+   "crate": false,
+   "effect": "",
+   "icon_key": "alloy",
+   "tags": [
+    "加工材料"
+   ],
+   "rarity": "fine",
+   "description": "废金属压制成的装甲基材。",
+   "salvage": 2
+  },
+  {
+   "id": "weave",
+   "name": "复合纤维",
+   "stack": 4,
+   "sell": 5,
+   "crate": false,
+   "effect": "",
+   "icon_key": "weave",
+   "tags": [
+    "加工材料"
+   ],
+   "rarity": "fine",
+   "description": "树脂浸渍的织物，用于背包、防弹衣和防护装备。",
+   "salvage": 2
+  },
+  {
+   "id": "sterile",
+   "name": "无菌敷料",
+   "stack": 5,
+   "sell": 5,
+   "crate": false,
+   "effect": "",
+   "icon_key": "sterile",
+   "tags": [
+    "加工材料"
+   ],
+   "rarity": "fine",
+   "description": "医疗站的无菌配料，可用于手术缝合或净化。",
+   "salvage": 1
+  },
+  {
+   "id": "detonator",
+   "name": "电子引信",
+   "stack": 4,
+   "sell": 6,
+   "crate": false,
+   "effect": "",
+   "icon_key": "detonator",
+   "tags": [
+    "加工材料"
+   ],
+   "rarity": "fine",
+   "description": "铜线与熔断器组装的触发零件。",
+   "salvage": 2
+  },
+  {
+   "id": "salve",
+   "name": "凝血药膏",
+   "stack": 3,
+   "sell": 9,
+   "crate": false,
+   "effect": "heal",
+   "power": 16,
+   "after": "heal",
+   "after_power": 36,
+   "duration": 9,
+   "lockout": 9,
+   "tags": [
+    "医疗"
+   ],
+   "icon_key": "salve",
+   "rarity": "rare",
+   "description": "先产生即时效果，再逐步恢复。同类物品共享使用间隔。"
+  },
+  {
+   "id": "field_meal",
+   "name": "压缩套餐",
+   "stack": 2,
+   "sell": 13,
+   "crate": false,
+   "effect": "food",
+   "power": 42,
+   "after": "stamina",
+   "after_power": 64,
+   "duration": 8,
+   "lockout": 8,
+   "tags": [
+    "食物"
+   ],
+   "icon_key": "field_meal",
+   "rarity": "rare",
+   "description": "先产生即时效果，再逐步恢复。同类物品共享使用间隔。"
+  },
+  {
+   "id": "gel",
+   "name": "应急能量胶",
+   "stack": 4,
+   "sell": 8,
+   "crate": false,
+   "effect": "stamina",
+   "power": 32,
+   "after": "stamina",
+   "after_power": 33,
+   "duration": 3,
+   "lockout": 5,
+   "tags": [
+    "体力"
+   ],
+   "icon_key": "gel",
+   "rarity": "rare",
+   "description": "先产生即时效果，再逐步恢复。同类物品共享使用间隔。"
+  },
+  {
+   "id": "neutralizer",
+   "name": "复合解毒针",
+   "stack": 2,
+   "sell": 16,
+   "crate": false,
+   "effect": "serum",
+   "power": 38,
+   "after": "heal",
+   "after_power": 24,
+   "duration": 6,
+   "lockout": 8,
+   "tags": [
+    "抑制感染"
+   ],
+   "icon_key": "neutralizer",
+   "rarity": "rare",
+   "description": "先产生即时效果，再逐步恢复。同类物品共享使用间隔。"
+  }
+ ],
+ "recipes": [
+  {
+   "id": "make_gauze",
+   "name": "绷带",
+   "station": "med_station",
+   "output": "gauze",
+   "count": 3,
+   "seconds": 3,
+   "cost": 1
+  },
+  {
+   "id": "make_suture",
+   "name": "缝合包",
+   "station": "med_station",
+   "output": "suture",
+   "count": 2,
+   "seconds": 6,
+   "cost": 2,
+   "ingredients": [
+    "alcohol"
+   ]
+  },
+  {
+   "id": "make_trauma",
+   "name": "创伤箱",
+   "station": "med_station",
+   "output": "trauma",
+   "count": 1,
+   "seconds": 8,
+   "cost": 4,
+   "ingredients": [
+    "sterile*2",
+    "herb*2"
+   ]
+  },
+  {
+   "id": "make_rice",
+   "name": "饭团",
+   "station": "food_synth",
+   "output": "rice",
+   "count": 3,
+   "seconds": 4,
+   "cost": 1
+  },
+  {
+   "id": "make_drymeal",
+   "name": "行军餐",
+   "station": "food_synth",
+   "output": "drymeal",
+   "count": 2,
+   "seconds": 6,
+   "cost": 3,
+   "ingredients": [
+    "grain*2"
+   ]
+  },
+  {
+   "id": "make_boost",
+   "name": "运动饮料",
+   "station": "food_synth",
+   "output": "boost",
+   "count": 2,
+   "seconds": 3,
+   "cost": 2,
+   "ingredients": [
+    "water"
+   ]
+  },
+  {
+   "id": "make_filter",
+   "name": "滤芯",
+   "station": "potion_brewer",
+   "output": "filter",
+   "count": 3,
+   "seconds": 5,
+   "cost": 2
+  },
+  {
+   "id": "make_saline",
+   "name": "输液袋",
+   "station": "potion_brewer",
+   "output": "saline",
+   "count": 2,
+   "seconds": 6,
+   "cost": 3,
+   "ingredients": [
+    "alcohol"
+   ]
+  },
+  {
+   "id": "make_purifier",
+   "name": "净化喷雾",
+   "station": "potion_brewer",
+   "output": "purifier",
+   "count": 1,
+   "seconds": 8,
+   "cost": 4,
+   "ingredients": [
+    "sterile",
+    "herb*2",
+    "filter"
+   ]
+  },
+  {
+   "id": "make_cells",
+   "name": "电池",
+   "station": "converter",
+   "output": "cells",
+   "count": 3,
+   "seconds": 6,
+   "cost": 4,
+   "ingredients": [
+    "wire"
+   ]
+  },
+  {
+   "id": "make_battery",
+   "name": "蓄能箱",
+   "station": "converter",
+   "output": "battery",
+   "count": 1,
+   "seconds": 10,
+   "cost": 7,
+   "ingredients": [
+    "cells*3",
+    "board",
+    "shard"
+   ]
+  },
+  {
+   "id": "make_plate",
+   "name": "陶瓷片",
+   "station": "fabricator",
+   "output": "plate",
+   "count": 2,
+   "seconds": 5,
+   "cost": 3,
+   "ingredients": [
+    "metal_scrap*2"
+   ]
+  },
+  {
+   "id": "make_helmet",
+   "name": "头盔",
+   "station": "fabricator",
+   "output": "helmet",
+   "count": 1,
+   "seconds": 8,
+   "cost": 4
+  },
+  {
+   "id": "make_vest",
+   "name": "纤维护甲",
+   "station": "fabricator",
+   "output": "vest",
+   "count": 1,
+   "seconds": 10,
+   "cost": 7,
+   "ingredients": [
+    "weave*2"
+   ]
+  },
+  {
+   "id": "make_boots",
+   "name": "轻便靴",
+   "station": "fabricator",
+   "output": "boots",
+   "count": 1,
+   "seconds": 7,
+   "cost": 4
+  },
+  {
+   "id": "make_fragpack",
+   "name": "雷包",
+   "station": "workbench",
+   "output": "fragpack",
+   "count": 1,
+   "seconds": 6,
+   "cost": 4,
+   "ingredients": [
+    "powder"
+   ]
+  },
+  {
+   "id": "make_shellpack",
+   "name": "炮弹箱",
+   "station": "workbench",
+   "output": "shellpack",
+   "count": 1,
+   "seconds": 7,
+   "cost": 5,
+   "ingredients": [
+    "powder*2",
+    "detonator",
+    "alloy"
+   ]
+  },
+  {
+   "id": "make_alloy",
+   "name": "合金板",
+   "station": "lab",
+   "output": "alloy",
+   "count": 2,
+   "cost": 2,
+   "seconds": 3,
+   "ingredients": [
+    "metal_scrap*3"
+   ]
+  },
+  {
+   "id": "make_weave",
+   "name": "复合纤维",
+   "station": "lab",
+   "output": "weave",
+   "count": 2,
+   "cost": 2,
+   "seconds": 3,
+   "ingredients": [
+    "fabric*3"
+   ]
+  },
+  {
+   "id": "make_sterile",
+   "name": "无菌敷料",
+   "station": "med_station",
+   "output": "sterile",
+   "count": 3,
+   "cost": 2,
+   "seconds": 3,
+   "ingredients": [
+    "fabric*2",
+    "alcohol"
+   ]
+  },
+  {
+   "id": "make_detonator",
+   "name": "电子引信",
+   "station": "workbench",
+   "output": "detonator",
+   "count": 2,
+   "cost": 3,
+   "seconds": 4,
+   "ingredients": [
+    "wire*2",
+    "fuse"
+   ]
+  },
+  {
+   "id": "make_salve",
+   "name": "凝血药膏",
+   "station": "med_station",
+   "output": "salve",
+   "count": 2,
+   "cost": 3,
+   "seconds": 5,
+   "ingredients": [
+    "sterile",
+    "herb*2"
+   ]
+  },
+  {
+   "id": "make_field_meal",
+   "name": "压缩套餐",
+   "station": "food_synth",
+   "output": "field_meal",
+   "count": 2,
+   "cost": 3,
+   "seconds": 5,
+   "ingredients": [
+    "grain*2",
+    "water",
+    "beef"
+   ]
+  },
+  {
+   "id": "make_gel",
+   "name": "应急能量胶",
+   "station": "food_synth",
+   "output": "gel",
+   "count": 3,
+   "cost": 2,
+   "seconds": 3,
+   "ingredients": [
+    "chocolate",
+    "water"
+   ]
+  },
+  {
+   "id": "make_neutralizer",
+   "name": "复合解毒针",
+   "station": "potion_brewer",
+   "output": "neutralizer",
+   "count": 2,
+   "cost": 4,
+   "seconds": 6,
+   "ingredients": [
+    "herb",
+    "sterile",
+    "shard"
+   ]
+  },
+  {
+   "id": "make_board",
+   "name": "电路板",
+   "station": "lab",
+   "output": "board",
+   "count": 1,
+   "cost": 3,
+   "seconds": 4,
+   "ingredients": [
+    "wire*2"
+   ]
+  },
+  {
+   "id": "make_repair",
+   "name": "修械箱",
+   "station": "lab",
+   "output": "repair",
+   "count": 1,
+   "cost": 5,
+   "seconds": 6,
+   "ingredients": [
+    "alloy",
+    "board",
+    "wire"
+   ]
+  },
+  {
+   "id": "make_heavy_vest",
+   "name": "重甲",
+   "station": "fabricator",
+   "output": "heavy_vest",
+   "count": 1,
+   "cost": 9,
+   "seconds": 9,
+   "ingredients": [
+    "vest",
+    "alloy*2",
+    "plate"
+   ]
+  },
+  {
+   "id": "make_pack",
+   "name": "远足背包",
+   "station": "fabricator",
+   "output": "pack",
+   "count": 1,
+   "cost": 4,
+   "seconds": 5,
+   "ingredients": [
+    "fabric*2"
+   ]
+  },
+  {
+   "id": "make_pads",
+   "name": "护膝",
+   "station": "fabricator",
+   "output": "pads",
+   "count": 1,
+   "cost": 3,
+   "seconds": 4,
+   "ingredients": [
+    "resin"
+   ]
+  },
+  {
+   "id": "make_mask",
+   "name": "呼吸面罩",
+   "station": "fabricator",
+   "output": "mask",
+   "count": 1,
+   "cost": 4,
+   "seconds": 5,
+   "ingredients": [
+    "fabric*2"
+   ]
+  },
+  {
+   "id": "make_gloves",
+   "name": "战术手套",
+   "station": "fabricator",
+   "output": "gloves",
+   "count": 1,
+   "cost": 3,
+   "seconds": 4,
+   "ingredients": [
+    "fabric"
+   ]
+  },
+  {
+   "id": "make_belt",
+   "name": "战术带",
+   "station": "fabricator",
+   "output": "belt",
+   "count": 1,
+   "cost": 4,
+   "seconds": 5,
+   "ingredients": [
+    "metal_scrap"
+   ]
+  },
+  {
+   "id": "make_snowboots",
+   "name": "防滑靴",
+   "station": "fabricator",
+   "output": "snowboots",
+   "count": 1,
+   "cost": 4,
+   "seconds": 5,
+   "ingredients": [
+    "boots",
+    "weave"
+   ]
+  },
+  {
+   "id": "make_watch",
+   "name": "手表",
+   "station": "fabricator",
+   "output": "watch",
+   "count": 1,
+   "cost": 4,
+   "seconds": 5,
+   "ingredients": [
+    "board",
+    "cells",
+    "metal_scrap"
+   ]
+  },
+  {
+   "id": "make_pendant",
+   "name": "护符",
+   "station": "converter",
+   "output": "pendant",
+   "count": 1,
+   "cost": 8,
+   "seconds": 7,
+   "ingredients": [
+    "shard*2",
+    "wire*2",
+    "alloy"
+   ]
+  },
+  {
+   "id": "make_lining",
+   "name": "甲衬",
+   "station": "fabricator",
+   "output": "lining",
+   "count": 2,
+   "cost": 2,
+   "seconds": 3
+  },
+  {
+   "id": "make_wire",
+   "name": "铜线",
+   "station": "lab",
+   "output": "wire",
+   "count": 2,
+   "cost": 2,
+   "seconds": 3,
+   "ingredients": [
+    "metal_scrap"
+   ]
+  },
+  {
+   "id": "make_fuse",
+   "name": "熔断器",
+   "station": "lab",
+   "output": "fuse",
+   "count": 2,
+   "cost": 2,
+   "seconds": 3,
+   "ingredients": [
+    "resin"
+   ]
+  },
+  {
+   "id": "make_water",
+   "name": "净水",
+   "station": "food_synth",
+   "output": "water",
+   "count": 3,
+   "cost": 1,
+   "seconds": 3
+  },
+  {
+   "id": "make_capsule",
+   "name": "抑制胶囊",
+   "station": "potion_brewer",
+   "output": "capsule",
+   "count": 2,
+   "cost": 2,
+   "seconds": 4,
+   "ingredients": [
+    "herb"
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "id": "local_beef",
+   "name": "食品店 · 炖肉罐头",
+   "source": "house_0",
+   "item": "beef",
+   "chance": 0.51,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_shellpack",
+   "name": "枪店 · 炮弹箱",
+   "source": "house_1",
+   "item": "shellpack",
+   "chance": 0.32,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "local_suture",
+   "name": "医院 · 缝合包",
+   "source": "house_2",
+   "item": "suture",
+   "chance": 0.43,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_wallet",
+   "name": "银行 · 钱包",
+   "source": "house_3",
+   "item": "wallet",
+   "chance": 0.51,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "local_diesel",
+   "name": "加油站 · 柴油",
+   "source": "house_4",
+   "item": "diesel",
+   "chance": 0.32,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_helmet",
+   "name": "警察局 · 头盔",
+   "source": "house_5",
+   "item": "helmet",
+   "chance": 0.43,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "local_wire",
+   "name": "仓储站 · 铜线",
+   "source": "house_6",
+   "item": "wire",
+   "chance": 0.51,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_fuse",
+   "name": "变电站 · 熔断器",
+   "source": "house_7",
+   "item": "fuse",
+   "chance": 0.32,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_rice",
+   "name": "公寓 · 饭团",
+   "source": "house_8",
+   "item": "rice",
+   "chance": 0.43,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_coffee",
+   "name": "咖啡馆 · 浓缩咖啡",
+   "source": "house_9",
+   "item": "coffee",
+   "chance": 0.51,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_lining",
+   "name": "消防局 · 甲衬",
+   "source": "house_10",
+   "item": "lining",
+   "chance": 0.32,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_water",
+   "name": "住宅 · 净水",
+   "source": "house_11",
+   "item": "water",
+   "chance": 0.43,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_memory",
+   "name": "图书馆 · 存储片",
+   "source": "house_12",
+   "item": "memory",
+   "chance": 0.51,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "local_peach",
+   "name": "酒店 · 蜜桃罐头",
+   "source": "house_13",
+   "item": "peach",
+   "chance": 0.32,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_purifier",
+   "name": "研究所 · 净化喷雾",
+   "source": "house_14",
+   "item": "purifier",
+   "chance": 0.43,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "local_cracker",
+   "name": "车站 · 苏打饼",
+   "source": "house_15",
+   "item": "cracker",
+   "chance": 0.51,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_repair",
+   "name": "机库 · 修械箱",
+   "source": "house_16",
+   "item": "repair",
+   "chance": 0.32,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "local_boost",
+   "name": "体育馆 · 运动饮料",
+   "source": "house_17",
+   "item": "boost",
+   "chance": 0.43,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_filter",
+   "name": "温室 · 滤芯",
+   "source": "house_18",
+   "item": "filter",
+   "chance": 0.51,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_cells",
+   "name": "写字楼 · 电池",
+   "source": "house_19",
+   "item": "cells",
+   "chance": 0.32,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_board",
+   "name": "灯塔 · 电路板",
+   "source": "house_20",
+   "item": "board",
+   "chance": 0.43,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_gauze",
+   "name": "救生站 · 绷带",
+   "source": "house_21",
+   "item": "gauze",
+   "chance": 0.51,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_oil",
+   "name": "港务站 · 机油",
+   "source": "house_22",
+   "item": "oil",
+   "chance": 0.32,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "local_drymeal",
+   "name": "山间驿站 · 行军餐",
+   "source": "house_23",
+   "item": "drymeal",
+   "chance": 0.43,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "crate_salt",
+   "name": "补给 · 补液盐",
+   "source": "crate",
+   "item": "salt",
+   "chance": 0.11,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "crate_gas",
+   "name": "补给 · 气罐",
+   "source": "crate",
+   "item": "gas",
+   "chance": 0.09,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "house_gloves",
+   "name": "建筑 · 战术手套",
+   "source": "house",
+   "item": "gloves",
+   "chance": 0.08,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "house_coin",
+   "name": "建筑 · 纪念币",
+   "source": "house",
+   "item": "coin",
+   "chance": 0.064,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "kill_mint",
+   "name": "击杀 · 薄荷糖",
+   "source": "kill",
+   "item": "mint",
+   "chance": 0.008,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "kill_wire",
+   "name": "击杀 · 铜线",
+   "source": "kill",
+   "item": "wire",
+   "chance": 0.012,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "supply_metal_scrap_6",
+   "name": "废金属 · 定向搜集 06",
+   "source": "house_6",
+   "item": "metal_scrap",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_metal_scrap_10",
+   "name": "废金属 · 定向搜集 10",
+   "source": "house_10",
+   "item": "metal_scrap",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_metal_scrap_15",
+   "name": "废金属 · 定向搜集 15",
+   "source": "house_15",
+   "item": "metal_scrap",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_metal_scrap_16",
+   "name": "废金属 · 定向搜集 16",
+   "source": "house_16",
+   "item": "metal_scrap",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_metal_scrap_22",
+   "name": "废金属 · 定向搜集 22",
+   "source": "house_22",
+   "item": "metal_scrap",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_fabric_8",
+   "name": "织物 · 定向搜集 08",
+   "source": "house_8",
+   "item": "fabric",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_fabric_11",
+   "name": "织物 · 定向搜集 11",
+   "source": "house_11",
+   "item": "fabric",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_fabric_12",
+   "name": "织物 · 定向搜集 12",
+   "source": "house_12",
+   "item": "fabric",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_fabric_13",
+   "name": "织物 · 定向搜集 13",
+   "source": "house_13",
+   "item": "fabric",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_fabric_17",
+   "name": "织物 · 定向搜集 17",
+   "source": "house_17",
+   "item": "fabric",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_fabric_21",
+   "name": "织物 · 定向搜集 21",
+   "source": "house_21",
+   "item": "fabric",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_resin_4",
+   "name": "工业树脂 · 定向搜集 04",
+   "source": "house_4",
+   "item": "resin",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_resin_6",
+   "name": "工业树脂 · 定向搜集 06",
+   "source": "house_6",
+   "item": "resin",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_resin_7",
+   "name": "工业树脂 · 定向搜集 07",
+   "source": "house_7",
+   "item": "resin",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_resin_16",
+   "name": "工业树脂 · 定向搜集 16",
+   "source": "house_16",
+   "item": "resin",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_resin_22",
+   "name": "工业树脂 · 定向搜集 22",
+   "source": "house_22",
+   "item": "resin",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_alcohol_2",
+   "name": "医用酒精 · 定向搜集 02",
+   "source": "house_2",
+   "item": "alcohol",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_alcohol_9",
+   "name": "医用酒精 · 定向搜集 09",
+   "source": "house_9",
+   "item": "alcohol",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_alcohol_10",
+   "name": "医用酒精 · 定向搜集 10",
+   "source": "house_10",
+   "item": "alcohol",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_alcohol_14",
+   "name": "医用酒精 · 定向搜集 14",
+   "source": "house_14",
+   "item": "alcohol",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_alcohol_21",
+   "name": "医用酒精 · 定向搜集 21",
+   "source": "house_21",
+   "item": "alcohol",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_herb_2",
+   "name": "药草 · 定向搜集 02",
+   "source": "house_2",
+   "item": "herb",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_herb_14",
+   "name": "药草 · 定向搜集 14",
+   "source": "house_14",
+   "item": "herb",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_herb_18",
+   "name": "药草 · 定向搜集 18",
+   "source": "house_18",
+   "item": "herb",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_herb_23",
+   "name": "药草 · 定向搜集 23",
+   "source": "house_23",
+   "item": "herb",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_grain_0",
+   "name": "谷物 · 定向搜集 00",
+   "source": "house_0",
+   "item": "grain",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_grain_8",
+   "name": "谷物 · 定向搜集 08",
+   "source": "house_8",
+   "item": "grain",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_grain_9",
+   "name": "谷物 · 定向搜集 09",
+   "source": "house_9",
+   "item": "grain",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_grain_11",
+   "name": "谷物 · 定向搜集 11",
+   "source": "house_11",
+   "item": "grain",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_grain_13",
+   "name": "谷物 · 定向搜集 13",
+   "source": "house_13",
+   "item": "grain",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_grain_18",
+   "name": "谷物 · 定向搜集 18",
+   "source": "house_18",
+   "item": "grain",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_grain_23",
+   "name": "谷物 · 定向搜集 23",
+   "source": "house_23",
+   "item": "grain",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 3
+  },
+  {
+   "id": "supply_powder_1",
+   "name": "发射药 · 定向搜集 01",
+   "source": "house_1",
+   "item": "powder",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_powder_5",
+   "name": "发射药 · 定向搜集 05",
+   "source": "house_5",
+   "item": "powder",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_powder_6",
+   "name": "发射药 · 定向搜集 06",
+   "source": "house_6",
+   "item": "powder",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_powder_16",
+   "name": "发射药 · 定向搜集 16",
+   "source": "house_16",
+   "item": "powder",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_shard_7",
+   "name": "异界碎晶 · 定向搜集 07",
+   "source": "house_7",
+   "item": "shard",
+   "chance": 0.54,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_shard_14",
+   "name": "异界碎晶 · 定向搜集 14",
+   "source": "house_14",
+   "item": "shard",
+   "chance": 0.54,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_shard_20",
+   "name": "异界碎晶 · 定向搜集 20",
+   "source": "house_20",
+   "item": "shard",
+   "chance": 0.54,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_wire_7",
+   "name": "铜线 · 定向搜集 07",
+   "source": "house_7",
+   "item": "wire",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_wire_19",
+   "name": "铜线 · 定向搜集 19",
+   "source": "house_19",
+   "item": "wire",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_wire_20",
+   "name": "铜线 · 定向搜集 20",
+   "source": "house_20",
+   "item": "wire",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_chocolate_0",
+   "name": "巧克力 · 定向搜集 00",
+   "source": "house_0",
+   "item": "chocolate",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_chocolate_9",
+   "name": "巧克力 · 定向搜集 09",
+   "source": "house_9",
+   "item": "chocolate",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_chocolate_17",
+   "name": "巧克力 · 定向搜集 17",
+   "source": "house_17",
+   "item": "chocolate",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_water_0",
+   "name": "净水 · 定向搜集 00",
+   "source": "house_0",
+   "item": "water",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_water_9",
+   "name": "净水 · 定向搜集 09",
+   "source": "house_9",
+   "item": "water",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_water_13",
+   "name": "净水 · 定向搜集 13",
+   "source": "house_13",
+   "item": "water",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_water_17",
+   "name": "净水 · 定向搜集 17",
+   "source": "house_17",
+   "item": "water",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_water_23",
+   "name": "净水 · 定向搜集 23",
+   "source": "house_23",
+   "item": "water",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_beef_8",
+   "name": "炖肉罐头 · 定向搜集 08",
+   "source": "house_8",
+   "item": "beef",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_beef_11",
+   "name": "炖肉罐头 · 定向搜集 11",
+   "source": "house_11",
+   "item": "beef",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_beef_15",
+   "name": "炖肉罐头 · 定向搜集 15",
+   "source": "house_15",
+   "item": "beef",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_salt_2",
+   "name": "补液盐 · 定向搜集 02",
+   "source": "house_2",
+   "item": "salt",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_salt_17",
+   "name": "补液盐 · 定向搜集 17",
+   "source": "house_17",
+   "item": "salt",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "supply_salt_21",
+   "name": "补液盐 · 定向搜集 21",
+   "source": "house_21",
+   "item": "salt",
+   "chance": 0.75,
+   "minimum": 1,
+   "maximum": 2
+  },
+  {
+   "id": "rift_shard",
+   "name": "入侵者残留 · 异界碎晶",
+   "source": "kill",
+   "item": "shard",
+   "chance": 0.026,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "rift_metal_scrap",
+   "name": "入侵者残留 · 废金属",
+   "source": "kill",
+   "item": "metal_scrap",
+   "chance": 0.035,
+   "minimum": 1,
+   "maximum": 1
+  },
+  {
+   "id": "rift_powder",
+   "name": "入侵者残留 · 发射药",
+   "source": "kill",
+   "item": "powder",
+   "chance": 0.014,
+   "minimum": 1,
+   "maximum": 1
+  }
+ ],
+ "npcs": [
+  {
+   "id": "field",
+   "name": "周弦",
+   "job": 2,
+   "trait": 3,
+   "hp": 102,
+   "damage": 17,
+   "cooldown": 0.45,
+   "range": 317,
+   "tags": [
+    "工程队"
+   ]
+  },
+  {
+   "id": "watch",
+   "name": "林澈",
+   "job": 1,
+   "trait": 0,
+   "hp": 119,
+   "damage": 23,
+   "cooldown": 0.79,
+   "range": 423,
+   "tags": [
+    "哨兵"
+   ]
+  },
+  {
+   "id": "courier",
+   "name": "张岚",
+   "job": 3,
+   "trait": 1,
+   "hp": 96,
+   "damage": 22,
+   "cooldown": 0.66,
+   "range": 347,
+   "tags": [
+    "侦察队"
+   ]
+  },
+  {
+   "id": "porter",
+   "name": "江冲",
+   "job": 4,
+   "trait": 2,
+   "hp": 123,
+   "damage": 19,
+   "cooldown": 0.72,
+   "range": 330,
+   "tags": [
+    "后勤队"
+   ]
+  },
+  {
+   "id": "guard",
+   "name": "韩砚",
+   "job": 1,
+   "trait": 4,
+   "hp": 99,
+   "damage": 42,
+   "cooldown": 1.1,
+   "range": 480,
+   "tags": [
+    "狙击手"
+   ]
+  },
+  {
+   "id": "medic",
+   "name": "程雨",
+   "job": 2,
+   "trait": 6,
+   "hp": 107,
+   "damage": 15,
+   "cooldown": 0.46,
+   "range": 288,
+   "tags": [
+    "支援队"
+   ]
+  }
+ ],
+ "tuning": {
+  "weapons": [
+   {
+    "name": "手枪",
+    "damage": 28,
+    "cooldown": 0.2,
+    "mag": 6,
+    "reload": 1.3,
+    "pellets": 1,
+    "spread": 0,
+    "noise": 1,
+    "range": 25,
+    "id": "pistol",
+    "template": "pistol",
+    "cost": 3,
+    "loot": true,
+    "cooldown_skill": 8,
+    "pool": "",
+    "velocity": 2400,
+    "penetrate": 1
+   },
+   {
+    "name": "冲锋枪",
+    "damage": 13,
+    "cooldown": 0.07,
+    "mag": 30,
+    "reload": 0.85,
+    "pellets": 1,
+    "spread": 0.045,
+    "noise": 1,
+    "range": 40,
+    "id": "smg",
+    "template": "smg",
+    "cost": 5,
+    "loot": true,
+    "cooldown_skill": 14,
+    "pool": "ammo",
+    "velocity": 2950,
+    "penetrate": 1
+   },
+   {
+    "name": "霰弹枪",
+    "damage": 16,
+    "cooldown": 0.8,
+    "mag": 6,
+    "reload": 2.6,
+    "pellets": 8,
+    "spread": 0.19,
+    "noise": 1.2,
+    "range": 20,
+    "id": "shotgun",
+    "template": "shotgun",
+    "cost": 6,
+    "loot": true,
+    "cooldown_skill": 12,
+    "pool": "",
+    "velocity": 2200,
+    "penetrate": 1
+   },
+   {
+    "name": "狙击枪",
+    "damage": 130,
+    "cooldown": 1.4,
+    "mag": 5,
+    "reload": 2.6,
+    "pellets": 1,
+    "spread": 0,
+    "penetrate": 4,
+    "noise": 1.2,
+    "range": 140,
+    "id": "sniper",
+    "template": "sniper",
+    "cost": 10,
+    "loot": true,
+    "cooldown_skill": 15,
+    "pool": "",
+    "velocity": 5600,
+    "ingredients": [
+     "metal_scrap"
+    ]
+   },
+   {
+    "name": "重机枪",
+    "damage": 70,
+    "cooldown": 0.25,
+    "mag": 100,
+    "reload": 4.5,
+    "pellets": 1,
+    "spread": 0.05,
+    "penetrate": 3,
+    "noise": 1.4,
+    "range": 65,
+    "id": "lmg",
+    "template": "lmg",
+    "cost": 10,
+    "loot": true,
+    "cooldown_skill": 18,
+    "pool": "",
+    "velocity": 3210,
+    "ingredients": [
+     "metal_scrap*2"
+    ]
+   },
+   {
+    "name": "手榴弹",
+    "damage": 95,
+    "radius": 6.5,
+    "cooldown": 1.2,
+    "mag": 1,
+    "reload": 1.2,
+    "noise": 2,
+    "range": 35,
+    "id": "grenade",
+    "template": "grenade",
+    "cost": 5,
+    "loot": false,
+    "cooldown_skill": 12,
+    "pool": "grenades"
+   },
+   {
+    "name": "火箭炮",
+    "damage": 200,
+    "radius": 8,
+    "cooldown": 1.2,
+    "mag": 1,
+    "reload": 3,
+    "noise": 2.5,
+    "range": 90,
+    "id": "rpg",
+    "template": "rpg",
+    "cost": 14,
+    "loot": false,
+    "cooldown_skill": 20,
+    "pool": "",
+    "ingredients": [
+     "alloy*2",
+     "detonator"
+    ]
+   },
+   {
+    "name": "近战",
+    "damage": 20,
+    "cooldown": 0.45,
+    "range": 36,
+    "id": "melee",
+    "template": "melee",
+    "cost": 2,
+    "loot": false,
+    "cooldown_skill": 8,
+    "pool": ""
+   }
+  ],
+  "mods": [
+   {
+    "id": "mag",
+    "name": "扩容",
+    "cost": 4,
+    "mount": "供弹",
+    "icon_key": "mag",
+    "description": "弹匣容量 +40%。"
+   },
+   {
+    "id": "sight",
+    "name": "瞄具",
+    "cost": 4,
+    "mount": "瞄具",
+    "icon_key": "sight",
+    "description": "循环安装下一副瞄准镜。"
+   },
+   {
+    "id": "suppressor",
+    "name": "消音",
+    "cost": 4,
+    "mount": "枪口",
+    "icon_key": "suppressor",
+    "description": "开火噪声 -60%，伤害 -10%。"
+   },
+   {
+    "id": "power",
+    "name": "异能",
+    "cost": 4,
+    "mount": "机匣",
+    "icon_key": "power",
+    "description": "每次有异能时消耗 1 点，伤害 +65%。"
+   }
+  ],
+  "items": [
+   {
+    "id": "ammo",
+    "name": "弹药",
+    "stack": 30,
+    "sell": 1,
+    "buy": 36,
+    "effect": "",
+    "icon": 24,
+    "icon_key": "ammo",
+    "description": "冲锋枪普通备弹，也可以交给营地防线。"
+   },
+   {
+    "id": "wood",
+    "name": "建材",
+    "stack": 4,
+    "sell": 6,
+    "buy": 44,
+    "effect": "",
+    "icon": 25,
+    "icon_key": "wood",
+    "description": "建造、维护与扩容。每份可拆为 4 份制造材料。"
+   },
+   {
+    "id": "food",
+    "name": "口粮",
+    "stack": 3,
+    "sell": 5,
+    "buy": 26,
+    "effect": "food",
+    "icon": 26,
+    "power": 56,
+    "icon_key": "food",
+    "description": "恢复饱食或供应营地成员的日常口粮。",
+    "lockout": 1.5
+   },
+   {
+    "id": "medkit",
+    "name": "急救包",
+    "stack": 2,
+    "sell": 12,
+    "buy": 42,
+    "effect": "heal",
+    "icon": 27,
+    "power": 45,
+    "icon_key": "medkit",
+    "description": "即时治疗。可在药品制作台生产。",
+    "lockout": 3.0
+   }
+  ]
+ },
+ "libraries": {
+  "series": [
+   {
+    "id": "coast",
+    "name": "海岸巡防",
+    "attrs": {
+     "finish": "蓝白搪瓷与海浪标线",
+     "color": "#42d6fb"
+    }
+   },
+   {
+    "id": "foundry",
+    "name": "熔炉救援",
+    "attrs": {
+     "finish": "安全橙与黑色警示条",
+     "color": "#ff9d42"
+    }
+   },
+   {
+    "id": "forest",
+    "name": "松林猎手",
+    "attrs": {
+     "finish": "松绿色金属与胡桃木",
+     "color": "#c8b473"
+    }
+   },
+   {
+    "id": "prism",
+    "name": "星夜棱镜",
+    "attrs": {
+     "finish": "石墨紫枪体与能量槽",
+     "color": "#ba92f5"
+    }
+   }
+  ]
+ }
+}

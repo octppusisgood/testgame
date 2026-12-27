@@ -1,0 +1,170 @@
+[
+  {
+    "id": "tide_pin",
+    "name": "潮针",
+    "template": "pistol",
+    "finish": "瓷白滑套、钴蓝下框、朱红照门与青色浪标",
+    "notes": "满匣首发更精准，适合短促点射。"
+  },
+  {
+    "id": "flash_hammer",
+    "name": "霹锤",
+    "template": "pistol",
+    "finish": "石墨黑握柄、橙黄护板、黑色斜纹与滚花枪口",
+    "notes": "最后一发提高威力，鼓励打空再换弹。"
+  },
+  {
+    "id": "amber_finch",
+    "name": "琥珀雀",
+    "template": "pistol",
+    "finish": "胡桃木曲柄、松绿机匣、细金羽纹与黄铜镶边",
+    "notes": "站定后精度提高，击杀可略微恢复体力。"
+  },
+  {
+    "id": "ink_moth",
+    "name": "墨蛾",
+    "template": "pistol",
+    "finish": "紫黑一体消声筒、浅紫切面和青色导光窗",
+    "notes": "瞄准时收紧散布，适合快速切换补枪。"
+  },
+  {
+    "id": "surf_skate",
+    "name": "踏浪",
+    "template": "smg",
+    "finish": "海蓝骨架托、瓷白护木、橙红警示线与弧形弹匣",
+    "notes": "移动中保持连射精度。"
+  },
+  {
+    "id": "fuse_box",
+    "name": "熔芯",
+    "template": "smg",
+    "finish": "熔橙方壳、深灰肩垫、黄黑折线与后置弹匣",
+    "notes": "开火初段射速较高，近距离命中可点燃敌人。"
+  },
+  {
+    "id": "pine_marten",
+    "name": "林貂",
+    "template": "smg",
+    "finish": "深色木托、橄榄绿圆鼓、黄铜滚边和金色叶纹",
+    "notes": "大弹鼓适合压制，以较长换弹时间平衡。"
+  },
+  {
+    "id": "prism_wasp",
+    "name": "棱蜂",
+    "template": "smg",
+    "finish": "烟紫护桥、镂空尾框、冰青发光窗与斜面前握把",
+    "notes": "切入武器后短时提高攻速。"
+  },
+  {
+    "id": "breakwater",
+    "name": "防波堤",
+    "template": "shotgun",
+    "finish": "浮标白与深海蓝拼色、红壳备弹与防滑泵柄",
+    "notes": "瞄准时弹丸更集中，适合在桥头守线。"
+  },
+  {
+    "id": "kiln_gate",
+    "name": "炉门",
+    "template": "shotgun",
+    "finish": "安全橙护罩、灰黑开槽尾托、隔热条与锯齿端帽",
+    "notes": "近距离命中可额外点燃目标。"
+  },
+  {
+    "id": "cedar_stag",
+    "name": "杉鹿",
+    "template": "shotgun",
+    "finish": "红棕木托与泵柄、松叶绿机身、金色包边和双管",
+    "notes": "首发弹丸数增加，装填节奏偏慢。"
+  },
+  {
+    "id": "lunar_shear",
+    "name": "月剪",
+    "template": "shotgun",
+    "finish": "黑紫悬架、双层青蓝导光条、月牙形泵柄",
+    "notes": "移动时散布扩大，静止瞄准可提高穿透。"
+  },
+  {
+    "id": "white_squall",
+    "name": "白飑",
+    "template": "rifle",
+    "finish": "白色分段护木、海军蓝伸缩托、红色嵌线与短镜",
+    "notes": "瞄准点射更稳定，连续移动时精度回落。"
+  },
+  {
+    "id": "iron_kite",
+    "name": "铁鸢",
+    "template": "rifle",
+    "finish": "橙色承力桥、灰钢短托、后置匣和双孔制退器",
+    "notes": "换弹后短时提高射速，适合突进。"
+  },
+  {
+    "id": "thorn_crown",
+    "name": "棘冠",
+    "template": "rifle",
+    "finish": "棕红木托、草绿枪身、暗金弯匣与刺叶纹",
+    "notes": "击杀后短时提高伤害，适合连续清敌。"
+  },
+  {
+    "id": "pulse_rail",
+    "name": "脉轨",
+    "template": "rifle",
+    "finish": "冷紫线圈、青色能量匣、银紫导轨与棱镜瞄具",
+    "notes": "技能期间射击增加弹速和穿透。"
+  },
+  {
+    "id": "far_beacon",
+    "name": "远灯",
+    "template": "sniper",
+    "finish": "瓷白骨架、蓝色长镜、暖红镜环与长消声筒",
+    "notes": "远距离命中标记目标，短时降低其速度。"
+  },
+  {
+    "id": "red_shift",
+    "name": "红移",
+    "template": "sniper",
+    "finish": "熔红装甲、铁灰厚管、双室制退器与重型前架",
+    "notes": "命中精英时伤害更高，射击间隔较长。"
+  },
+  {
+    "id": "ridge_owl",
+    "name": "岭鸮",
+    "template": "sniper",
+    "finish": "琥珀木一体托、墨绿细长瞄具、黄铜镜箍和羽饰",
+    "notes": "静止瞄准提高伤害，击杀可返还备弹。"
+  },
+  {
+    "id": "null_star",
+    "name": "零星",
+    "template": "sniper",
+    "finish": "蓝紫长轨、青白星芯、镂空肩托与后置电池匣",
+    "notes": "首发具备额外穿透，换弹时间较长。"
+  },
+  {
+    "id": "sea_fort",
+    "name": "海垒",
+    "template": "lmg",
+    "finish": "雪白护甲、深蓝弹链箱、金属弹链和折叠前架",
+    "notes": "站定射击时散布减小，适合据点防守。"
+  },
+  {
+    "id": "forge_bell",
+    "name": "炉钟",
+    "template": "lmg",
+    "finish": "亮橙转管套、钛灰冷却环、外露铜齿与圆鼓",
+    "notes": "连续开火至弹量较低时提高射速。"
+  },
+  {
+    "id": "moss_bear",
+    "name": "苔熊",
+    "template": "lmg",
+    "finish": "橄榄绿散热罩、胡桃木托、黄铜铆钉与钢制盘鼓",
+    "notes": "压制精英时附带短时减速。"
+  },
+  {
+    "id": "night_array",
+    "name": "夜阵",
+    "template": "lmg",
+    "finish": "曜黑悬臂、紫色散热鳍、青蓝阵列和双层电池匣",
+    "notes": "启动技能后强化弹速与穿透，适合密集敌群。"
+  }
+]

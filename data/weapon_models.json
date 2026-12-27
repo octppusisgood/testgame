@@ -1,0 +1,261 @@
+{
+ "pistol": {
+  "name": "手枪",
+  "kind": "pistol",
+  "series": "base",
+  "feed": "grip",
+  "length": 0.265
+ },
+ "smg": {
+  "name": "冲锋枪",
+  "kind": "smg",
+  "series": "base",
+  "feed": "mag",
+  "length": 0.536
+ },
+ "shotgun": {
+  "name": "霰弹枪",
+  "kind": "shotgun",
+  "series": "base",
+  "feed": "shell",
+  "length": 0.905
+ },
+ "rifle": {
+  "name": "步枪",
+  "kind": "rifle",
+  "series": "base",
+  "feed": "mag",
+  "length": 0.845
+ },
+ "sniper": {
+  "name": "狙击枪",
+  "kind": "sniper",
+  "series": "base",
+  "feed": "mag",
+  "length": 1.106
+ },
+ "lmg": {
+  "name": "重机枪",
+  "kind": "lmg",
+  "series": "base",
+  "feed": "belt",
+  "length": 1.027
+ },
+ "rpg": {
+  "name": "火箭炮",
+  "kind": "rpg",
+  "series": "base",
+  "feed": "rocket",
+  "length": 1.14
+ },
+ "tide_pin": {
+  "name": "潮针",
+  "kind": "pistol",
+  "series": "coast",
+  "feed": "grip",
+  "length": 0.265
+ },
+ "flash_hammer": {
+  "name": "霹锤",
+  "kind": "pistol",
+  "series": "foundry",
+  "feed": "grip",
+  "length": 0.265
+ },
+ "amber_finch": {
+  "name": "琥珀雀",
+  "kind": "pistol",
+  "series": "forest",
+  "feed": "grip",
+  "length": 0.265
+ },
+ "ink_moth": {
+  "name": "墨蛾",
+  "kind": "pistol",
+  "series": "prism",
+  "feed": "grip",
+  "length": 0.265
+ },
+ "surf_skate": {
+  "name": "踏浪",
+  "kind": "smg",
+  "series": "coast",
+  "feed": "mag",
+  "length": 0.536
+ },
+ "fuse_box": {
+  "name": "熔芯",
+  "kind": "smg",
+  "series": "foundry",
+  "feed": "rear",
+  "length": 0.536
+ },
+ "pine_marten": {
+  "name": "林貂",
+  "kind": "smg",
+  "series": "forest",
+  "feed": "drum",
+  "length": 0.536
+ },
+ "prism_wasp": {
+  "name": "棱蜂",
+  "kind": "smg",
+  "series": "prism",
+  "feed": "mag",
+  "length": 0.536
+ },
+ "breakwater": {
+  "name": "防波堤",
+  "kind": "shotgun",
+  "series": "coast",
+  "feed": "shell",
+  "length": 0.905
+ },
+ "kiln_gate": {
+  "name": "炉门",
+  "kind": "shotgun",
+  "series": "foundry",
+  "feed": "shell",
+  "length": 0.905
+ },
+ "cedar_stag": {
+  "name": "杉鹿",
+  "kind": "shotgun",
+  "series": "forest",
+  "feed": "shell",
+  "length": 0.905
+ },
+ "lunar_shear": {
+  "name": "月剪",
+  "kind": "shotgun",
+  "series": "prism",
+  "feed": "shell",
+  "length": 0.905
+ },
+ "white_squall": {
+  "name": "白飑",
+  "kind": "rifle",
+  "series": "coast",
+  "feed": "mag",
+  "length": 0.845
+ },
+ "iron_kite": {
+  "name": "铁鸢",
+  "kind": "rifle",
+  "series": "foundry",
+  "feed": "rear",
+  "length": 0.845
+ },
+ "thorn_crown": {
+  "name": "棘冠",
+  "kind": "rifle",
+  "series": "forest",
+  "feed": "mag",
+  "length": 0.845
+ },
+ "pulse_rail": {
+  "name": "脉轨",
+  "kind": "rifle",
+  "series": "prism",
+  "feed": "mag",
+  "length": 0.845
+ },
+ "far_beacon": {
+  "name": "远灯",
+  "kind": "sniper",
+  "series": "coast",
+  "feed": "mag",
+  "length": 1.106
+ },
+ "red_shift": {
+  "name": "红移",
+  "kind": "sniper",
+  "series": "foundry",
+  "feed": "mag",
+  "length": 1.106
+ },
+ "ridge_owl": {
+  "name": "岭鸮",
+  "kind": "sniper",
+  "series": "forest",
+  "feed": "mag",
+  "length": 1.106
+ },
+ "null_star": {
+  "name": "零星",
+  "kind": "sniper",
+  "series": "prism",
+  "feed": "rear",
+  "length": 1.106
+ },
+ "sea_fort": {
+  "name": "海垒",
+  "kind": "lmg",
+  "series": "coast",
+  "feed": "belt",
+  "length": 1.027
+ },
+ "forge_bell": {
+  "name": "炉钟",
+  "kind": "lmg",
+  "series": "foundry",
+  "feed": "drum",
+  "length": 1.027
+ },
+ "moss_bear": {
+  "name": "苔熊",
+  "kind": "lmg",
+  "series": "forest",
+  "feed": "drum",
+  "length": 1.027
+ },
+ "night_array": {
+  "name": "夜阵",
+  "kind": "lmg",
+  "series": "prism",
+  "feed": "rear",
+  "length": 1.027
+ },
+ "fa_sparrow": {
+  "name": "掠影",
+  "kind": "smg",
+  "series": "base",
+  "feed": "mag",
+  "length": 0.536
+ },
+ "fa_flare": {
+  "name": "熔断",
+  "kind": "shotgun",
+  "series": "foundry",
+  "feed": "shell",
+  "length": 0.905
+ },
+ "fa_rue": {
+  "name": "春汛",
+  "kind": "instrument",
+  "series": "forest",
+  "feed": "rotor",
+  "length": 0.428
+ },
+ "fa_ratchet": {
+  "name": "铆心",
+  "kind": "instrument",
+  "series": "foundry",
+  "feed": "rotor",
+  "length": 0.709
+ },
+ "fa_polaris": {
+  "name": "天枢",
+  "kind": "instrument",
+  "series": "coast",
+  "feed": "rotor",
+  "length": 0.435
+ },
+ "fa_echo": {
+  "name": "听潮",
+  "kind": "instrument",
+  "series": "prism",
+  "feed": "rotor",
+  "length": 0.448
+ }
+}

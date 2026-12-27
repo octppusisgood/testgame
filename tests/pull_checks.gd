@@ -1,0 +1,85 @@
+extends SceneTree
+var failed:=0
+var total:=0
+func check(ok:bool,label:String):
+	total+=1
+	if not ok:
+		failed+=1
+		printerr(label)
+func _initialize(): call_deferred("run")
+func run():
+	var app=preload("res://tests/field_driver.gd").new()
+	root.add_child(app)
+	app.profile_root="user://pull_tests/"+str(OS.get_process_id())
+	app.load_mode("normal")
+	app.action("enter")
+	app.action("new")
+	app.go("play")
+	var w=app.sim
+	var s=w.s
+	w.crowd.units.clear()
+	s.field.freeze=true
+	s.player=Vector2(826,300)
+	var origin=s.player
+	var p=origin+Vector2(544,0)
+	w.blocks.append(Rect2(origin-Vector2(180,60),Vector2(5,120)))
+	w.cover_version+=1
+	for spot in [p,origin-Vector2(390,0),origin+Vector2(659,0)]: w.energy.spill(s,spot,0)
+	app.step(40)
+	check(w.energy.flight.is_empty() and s.drops.size()==3,"unchanged passive pickup")
+	app.go("pause")
+	app.press_key(KEY_4)
+	check(w.energy.pull_left(s)==0,"ignore while paused")
+	app.go("play")
+	app.binds[str(KEY_4)]=KEY_8
+	app.press_key(KEY_4)
+	check(w.energy.pull_left(s)==0,"old binding inactive")
+	app.press_key(KEY_8)
+	check(w.energy.pull_left(s)==150 and w.energy.cooldown(s)==600,"remap")
+	app.step(6)
+	check(w.energy.flight.size()==1 and s.drops.size()==3,"distant open only")
+	app.press_key(KEY_8)
+	check(w.energy.pull_left(s)==144 and w.energy.cooldown(s)==594,"no refresh")
+	check(w.energy.sense_left(s)==90 and w.energy.sensed.size()==2,"scan excludes active flights")
+	var copy=preload("res://world.gd").new()
+	copy.restore(w.snapshot())
+	check(copy.energy.pull_left(copy.s)==144 and copy.energy.cooldown(copy.s)==594,"save and resume")
+	app.step(144)
+	check(w.energy.pull_left(s)==0 and s.drops.size()==2 and w.actor().xp==6,"end and wall")
+	w.energy.spill(s,p,0)
+	w.energy.spill(s,origin+Vector2(210,0),0)
+	app.step(80)
+	check(w.actor().xp==12 and s.drops.size()==3,"passive after skill")
+	check(w.energy.sense_left(s)==0 and w.energy.sensed.is_empty(),"vanishes on timer")
+	var remaining=w.energy.cooldown(s)
+	var locations=s.drops.map(func(drop):return drop.p)
+	app.press_key(KEY_8)
+	check(w.energy.sensed.size()==2 and w.energy.sensed.any(func(drop):return drop.p.x<origin.x),"detect wall direction and merge same direction")
+	app.step(40)
+	app.press_key(KEY_8)
+	check(w.energy.sense_left(s)==90 and w.energy.cooldown(s)==remaining-40,"repeat scan without moving cooldown")
+	app.step(95)
+	check(w.actor().xp==12 and w.energy.flight.is_empty() and s.drops.map(func(drop):return drop.p)==locations,"scan changes no world rewards or positions")
+	app.step(234)
+	app.press_key(KEY_8)
+	check(w.energy.cooldown(s)==1,"cooldown")
+	app.step(1)
+	check(w.energy.cooldown(s)==0 and w.energy.pull_left(s)==0,"ready waits for manual activation")
+	app.press_key(KEY_8)
+	check(w.energy.pull_left(s)==150 and w.energy.sense_left(s)==0,"cast again")
+	app.step(62)
+	check(w.actor().xp==18 and s.drops.size()==2,"recall only in range and unblocked")
+	var isolated=preload("res://world.gd").new()
+	isolated.start(578,[],[0,0,0,0])
+	var q=isolated.s
+	isolated.energy.trigger(q)
+	isolated.energy.add(q,{"p":q.player+Vector2.RIGHT*420.,"xp":0,"armor":4})
+	isolated.energy.spill(q,q.player+Vector2.UP*1281.,0)
+	isolated.energy.trigger(q)
+	check(isolated.energy.sensed.is_empty(),"exclude distant or equipment-only")
+	for j in 12: isolated.energy.spill(q,q.player+Vector2.from_angle(TAU*j/12.)*1200.,0)
+	isolated.energy.trigger(q)
+	check(isolated.energy.sensed.size()==6,"six directions max")
+	print("PULL ",total," failures ",failed)
+	quit(int(failed!=0))
+

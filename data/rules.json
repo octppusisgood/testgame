@@ -1,0 +1,1407 @@
+{
+ "schema": 1,
+ "day": 480,
+ "days": 3,
+ "extraction": 30,
+ "gate_hp": 460,
+ "revive": 25,
+ "items": [
+  "弹药",
+  "建材",
+  "口粮",
+  "急救包"
+ ],
+ "stack": [
+  30,
+  4,
+  3,
+  2
+ ],
+ "sell": [
+  1,
+  6,
+  5,
+  12
+ ],
+ "builds": [
+  [
+   "core",
+   "营地核心",
+   4,
+   350
+  ],
+  [
+   "barricade",
+   "路障",
+   1,
+   240
+  ],
+  [
+   "gun",
+   "自动炮塔",
+   3,
+   160
+  ],
+  [
+   "lab",
+   "加工站",
+   3,
+   180
+  ],
+  [
+   "tower",
+   "信号塔",
+   3,
+   175
+  ],
+  [
+   "mortar",
+   "迫击炮",
+   5,
+   230
+  ],
+  [
+   "spikes",
+   "地刺",
+   2,
+   115
+  ],
+  [
+   "radar",
+   "雷达站",
+   4,
+   205
+  ],
+  [
+   "hmg",
+   "重机枪",
+   3,
+   180
+  ],
+  [
+   "wall",
+   "围墙段",
+   2,
+   300
+  ],
+  [
+   "lamp",
+   "照明灯",
+   3,
+   50
+  ],
+  [
+   "generator",
+   "发电机",
+   5,
+   100
+  ],
+  [
+   "solar",
+   "太阳能电池板",
+   4,
+   60
+  ],
+  [
+   "windmill",
+   "自制风力发电机",
+   5,
+   80
+  ],
+  [
+   "anomaly_gen",
+   "异能发电机",
+   5,
+   120
+  ],
+  [
+   "containment",
+   "异能储存仓",
+   5,
+   120
+  ],
+  [
+   "workbench",
+   "弹药加工台",
+   1,
+   100
+  ],
+  [
+   "converter",
+   "异能转换台",
+   1,
+   120
+  ],
+  [
+   "fabricator",
+   "装备制作台",
+   4,
+   150
+  ],
+  [
+   "food_synth",
+   "食品加工台",
+   4,
+   120
+  ],
+  [
+   "med_station",
+   "药品制作台",
+   4,
+   120
+  ],
+  [
+   "potion_brewer",
+   "医疗台",
+   3,
+   120
+  ],
+  [
+   "cannon",
+   "火炮",
+   14,
+   200
+  ],
+  [
+   "storage",
+   "仓库",
+   3,
+   250
+  ]
+ ],
+ "skills": [
+  [
+   "火力",
+   "伤害 +3",
+   [
+    "damage",
+    "mag",
+    "reload",
+    "speed"
+   ]
+  ],
+  [
+   "身法",
+   "步速 +8%",
+   [
+    "speed",
+    "quiet",
+    "energy",
+    "heal"
+   ]
+  ],
+  [
+   "工程",
+   "炮击 +9",
+   [
+    "turret",
+    "repair",
+    "machine",
+    "mag"
+   ]
+  ],
+  [
+   "生存",
+   "生命 +15",
+   [
+    "life",
+    "heal",
+    "ration",
+    "quiet"
+   ]
+  ],
+  [
+   "救护",
+   "治疗 +15",
+   [
+    "heal",
+    "life",
+    "machine",
+    "repair"
+   ]
+  ],
+  [
+   "侦察",
+   "噪声 −10%",
+   [
+    "quiet",
+    "speed",
+    "reload",
+    "damage"
+   ]
+  ],
+  [
+   "后勤",
+   "批次产速 +25%",
+   [
+    "machine",
+    "ration",
+    "mag",
+    "repair"
+   ]
+  ],
+  [
+   "突击",
+   "弹匣容量 +5",
+   [
+    "mag",
+    "damage",
+    "speed",
+    "life"
+   ]
+  ]
+ ],
+ "effects": {
+  "damage": "子弹伤害 +3",
+  "mag": "弹匣容量 +5",
+  "reload": "换弹加速 15%",
+  "speed": "移动速度 +8%",
+  "energy": "冲刺消耗降低",
+  "heal": "治疗效果 +15",
+  "turret": "防守火力 +9",
+  "repair": "每次修复 +45",
+  "machine": "生产速度 +25%",
+  "life": "生命上限 +15",
+  "ration": "饥饿减慢",
+  "quiet": "惊动半径缩小"
+ },
+ "sources": [
+  [
+   -1550,
+   150
+  ],
+  [
+   1160,
+   833
+  ]
+ ],
+ "gate": [
+  65,
+  -1550
+ ],
+ "crates": [
+  [
+   141,
+   275
+  ],
+  [
+   -267,
+   123
+  ],
+  [
+   207,
+   -448
+  ],
+  [
+   -757,
+   908
+  ],
+  [
+   1210,
+   240
+  ],
+  [
+   -1180,
+   480
+  ],
+  [
+   -374,
+   -1060
+  ],
+  [
+   455,
+   -1080
+  ],
+  [
+   -1150,
+   1100
+  ],
+  [
+   1065,
+   -1050
+  ],
+  [
+   995,
+   1267
+  ],
+  [
+   1530,
+   -805
+  ],
+  [
+   -1060,
+   -1500
+  ],
+  [
+   215,
+   1440
+  ],
+  [
+   -2640,
+   2083
+  ],
+  [
+   -2158,
+   -2388
+  ],
+  [
+   -2090,
+   -375
+  ],
+  [
+   2586,
+   1431
+  ],
+  [
+   -1120,
+   2200
+  ],
+  [
+   2408,
+   -2852
+  ],
+  [
+   2321,
+   -2144
+  ],
+  [
+   1355,
+   2770
+  ],
+  [
+   -2263,
+   1022
+  ],
+  [
+   2264,
+   509
+  ],
+  [
+   -250,
+   -2325
+  ],
+  [
+   -2572,
+   -990
+  ],
+  [
+   -1390,
+   -591
+  ],
+  [
+   -1176,
+   -2592
+  ],
+  [
+   429,
+   2460
+  ],
+  [
+   2688,
+   2234
+  ],
+  [-3910, -188], [-3550, -1460], [-3630, -2900], [-3810, 1310],
+  [-1600, -3760], [255, -3570], [3540, -2250], [3540, -990], [3670, 2930],
+  [-3150, 3600], [-1920, 4030], [-730, 3550], [1640, 4055], [2900, 3920]
+ ],
+ "rescue": [
+  [
+   -970,
+   290
+  ],
+  [
+   1030,
+   -350
+  ]
+ ],
+ "expedition": {
+  "days": 15,
+  "day": 960,
+  "gate_hp": 2600,
+  "sources": [
+   [
+    -1550,
+    150
+   ],
+   [
+    1160,
+    833
+   ],
+   [
+    -1160,
+    1540
+   ],
+   [
+    1290,
+    -1120
+   ],
+   [
+    -1150,
+    -1260
+   ],
+   [
+    1502,
+    1090
+   ]
+  ],
+  "rescue": [
+   [
+    1250,
+    -485
+   ],
+   [
+    -1230,
+    -320
+   ],
+   [
+    1010,
+    622
+   ],
+   [
+    -1740,
+    1060
+   ],
+   [
+    2409,
+    -2052
+   ],
+   [
+    -2271,
+    2527
+   ]
+  ],
+  "raid_limit": 500
+ },
+ "facilities": [
+  [
+   "东区诊所",
+   1155,
+   490,
+   [
+    18,
+    1,
+    2,
+    2
+   ]
+  ],
+  [
+   "北站军械库",
+   -825,
+   -1320,
+   [
+    120,
+    4,
+    0,
+    0
+   ]
+  ],
+  [
+   "南桥工地",
+   -820,
+   1270,
+   [
+    0,
+    9,
+    2,
+    0
+   ]
+  ],
+  [
+   "冷库",
+   1370,
+   -830,
+   [
+    24,
+    2,
+    5,
+    1
+   ]
+  ]
+ ],
+ "shop": [
+  [
+   "弹药箱 · 30 发",
+   36
+  ],
+  [
+   "建材包 · 4 份",
+   44
+  ],
+  [
+   "行军口粮 · 3 份",
+   26
+  ],
+  [
+   "急救包 · 2 份",
+   42
+  ],
+  [
+   "永久能力 · 后勤",
+   90
+  ],
+  [
+   "永久能力 · 突击",
+   120
+  ],
+  [
+   "图纸 · 消音器",
+   60
+  ],
+  [
+   "图纸 · 材料包",
+   90
+  ]
+ ],
+ "guns": [
+  {
+   "name": "手枪",
+   "caliber": "pistol",
+   "damage": 28,
+   "cooldown": 0.2,
+   "mag": 6,
+   "reload": 1.3,
+   "pellets": 1,
+   "spread": 0,
+   "noise": 1,
+   "aim_fov": 52,
+   "range": 25,
+   "flash": 0.16,
+   "falloff": [
+    [
+     5,
+     1
+    ],
+    [
+     10,
+     0.8
+    ],
+    [
+     15,
+     0.6
+    ],
+    [
+     20,
+     0.3
+    ]
+   ],
+   "dist_spread": [
+    [
+     10,
+     0
+    ],
+    [
+     15,
+     0.02
+    ],
+    [
+     20,
+     0.04
+    ]
+   ],
+   "headshot_range": 10,
+   "key": "pistol"
+  },
+  {
+   "name": "冲锋枪",
+   "caliber": "smg",
+   "damage": 13,
+   "cooldown": 0.07,
+   "mag": 30,
+   "reload": 0.85,
+   "pellets": 1,
+   "spread": 0.045,
+   "auto": true,
+   "noise": 1,
+   "aim_fov": 55,
+   "range": 40,
+   "flash": 0.12,
+   "falloff": [
+    [
+     20,
+     1
+    ],
+    [
+     25,
+     0.8
+    ],
+    [
+     30,
+     0.65
+    ],
+    [
+     40,
+     0.5
+    ]
+   ],
+   "key": "smg"
+  },
+  {
+   "name": "霰弹枪",
+   "caliber": "shotgun",
+   "damage": 16,
+   "cooldown": 0.8,
+   "mag": 6,
+   "reload": 2.6,
+   "pellets": 8,
+   "spread": 0.19,
+   "noise": 1.2,
+   "aim_fov": 58,
+   "range": 20,
+   "flash": 0.42,
+   "key": "shotgun"
+  },
+  {
+   "name": "步枪",
+   "caliber": "rifle",
+   "damage": 32,
+   "cooldown": 0.12,
+   "mag": 30,
+   "reload": 1.9,
+   "pellets": 1,
+   "spread": 0.02,
+   "auto": true,
+   "penetrate": 2,
+   "noise": 1,
+   "aim_fov": 50,
+   "range": 75,
+   "flash": 0.2,
+   "key": "rifle"
+  },
+  {
+   "name": "狙击枪",
+   "caliber": "sniper",
+   "damage": 130,
+   "cooldown": 1.4,
+   "mag": 5,
+   "reload": 2.6,
+   "pellets": 1,
+   "spread": 0,
+   "head_mult": 3,
+   "auto": true,
+   "penetrate": 4,
+   "noise": 1.2,
+   "aim_fov": 24,
+   "range": 140,
+   "flash": 0.5,
+   "key": "sniper"
+  },
+  {
+   "name": "重机枪",
+   "caliber": "lmg",
+   "damage": 70,
+   "cooldown": 0.25,
+   "mag": 100,
+   "reload": 4.5,
+   "pellets": 1,
+   "spread": 0.05,
+   "auto": true,
+   "penetrate": 3,
+   "noise": 1.4,
+   "aim_fov": 58,
+   "range": 65,
+   "flash": 0.3,
+   "key": "lmg"
+  },
+  {
+   "name": "手榴弹",
+   "damage": 95,
+   "radius": 6.5,
+   "cooldown": 1.2,
+   "mag": 1,
+   "reload": 1.2,
+   "explosive": true,
+   "noise": 2,
+   "aim_fov": 60,
+   "range": 35,
+   "flash": 0.5,
+   "key": "grenade"
+  },
+  {
+   "name": "火箭炮",
+   "damage": 200,
+   "radius": 8,
+   "cooldown": 1.2,
+   "mag": 1,
+   "reload": 3,
+   "explosive": true,
+   "rocket": true,
+   "noise": 2.5,
+   "aim_fov": 60,
+   "range": 90,
+   "flash": 0.65,
+   "key": "rpg"
+  },
+  {
+   "name": "近战",
+   "damage": 20,
+   "cooldown": 0.45,
+   "melee": true,
+   "range": 36,
+   "arc": 1,
+   "aim_fov": 60,
+   "key": "melee"
+  }
+ ],
+ "tiers": [
+  {
+   "name": "普通丧尸",
+   "hp": 100,
+   "damage": 10,
+   "speed": 1.74,
+   "cooldown": 1.5,
+   "resist": 0,
+   "scale": 1,
+   "acid": false,
+   "knockback": false,
+   "summon": false
+  },
+  {
+   "name": "变异猎犬",
+   "hp": 120,
+   "damage": 30,
+   "speed": 2.83,
+   "cooldown": 1.5,
+   "resist": -0.2,
+   "scale": 1.35,
+   "acid": false,
+   "knockback": false,
+   "summon": false,
+   "hound": true
+  },
+  {
+   "name": "撕裂者",
+   "hp": 120,
+   "damage": 15,
+   "speed": 1.1,
+   "cooldown": 0.65,
+   "resist": 0.1,
+   "scale": 1.1,
+   "acid": false,
+   "knockback": false,
+   "summon": false
+  },
+  {
+   "name": "暴食尸",
+   "hp": 220,
+   "damage": 16,
+   "speed": 0.9,
+   "cooldown": 1,
+   "resist": 0.15,
+   "scale": 1.25,
+   "acid": false,
+   "knockback": false,
+   "summon": false
+  },
+  {
+   "name": "异变狼蛛",
+   "hp": 120,
+   "damage": 20,
+   "speed": 2.61,
+   "cooldown": 1,
+   "resist": 0,
+   "scale": 1,
+   "acid": false,
+   "knockback": false,
+   "summon": false,
+   "spider": true
+  },
+  {
+   "name": "装甲尸",
+   "hp": 300,
+   "damage": 18,
+   "speed": 0.85,
+   "cooldown": 0.9,
+   "resist": 0.35,
+   "scale": 1.2,
+   "acid": false,
+   "knockback": false,
+   "summon": false
+  },
+  {
+   "name": "尸王",
+   "hp": 500,
+   "damage": 26,
+   "speed": 1.05,
+   "cooldown": 0.7,
+   "resist": 0.3,
+   "scale": 1.35,
+   "acid": false,
+   "knockback": true,
+   "summon": false
+  },
+  {
+   "name": "尸皇",
+   "hp": 850,
+   "damage": 34,
+   "speed": 1.1,
+   "cooldown": 0.6,
+   "resist": 0.4,
+   "scale": 1.5,
+   "acid": true,
+   "knockback": true,
+   "summon": false
+  },
+  {
+   "name": "尸神·天灾",
+   "hp": 3000,
+   "damage": 60,
+   "speed": 1,
+   "cooldown": 0.8,
+   "resist": 0.5,
+   "scale": 14,
+   "acid": true,
+   "knockback": true,
+   "summon": true
+  }
+ ],
+ "tree": [
+  {
+   "id": "g1",
+   "name": "稳定握把",
+   "desc": "枪械散布 -10%",
+   "cost": 5
+  },
+  {
+   "id": "g2",
+   "name": "扩容弹匣 I",
+   "desc": "弹匣容量 +20%",
+   "cost": 5
+  },
+  {
+   "id": "g3",
+   "name": "快拔弹匣",
+   "desc": "换弹时间 -15%",
+   "cost": 8
+  },
+  {
+   "id": "g4",
+   "name": "穿甲弹头",
+   "desc": "枪械伤害 +10%",
+   "cost": 8
+  },
+  {
+   "id": "g5",
+   "name": "扳机微调",
+   "desc": "射击间隔 -10%",
+   "cost": 10
+  },
+  {
+   "id": "g6",
+   "name": "精密瞄具",
+   "desc": "准星压住敌人时射程 +15%",
+   "cost": 10
+  },
+  {
+   "id": "g7",
+   "name": "双联供弹",
+   "desc": "弹匣容量 +30%",
+   "cost": 12
+  },
+  {
+   "id": "g8",
+   "name": "高爆弹头",
+   "desc": "枪械伤害 +15%",
+   "cost": 12
+  },
+  {
+   "id": "g9",
+   "name": "枪管强化",
+   "desc": "武器射程 +20%",
+   "cost": 15
+  },
+  {
+   "id": "g10",
+   "name": "枪神",
+   "desc": "伤害 +25% · 换弹 -20%",
+   "cost": 20
+  }
+ ],
+ "body": [
+  {
+   "id": "vitality",
+   "name": "生命强化",
+   "max": 100,
+   "desc": "生命上限 +2"
+  },
+  {
+   "id": "endurance",
+   "name": "耐力强化",
+   "max": 100,
+   "desc": "体力上限 +2"
+  },
+  {
+   "id": "recovery",
+   "name": "恢复强化",
+   "max": 100,
+   "desc": "体力恢复 +0.5/秒"
+  },
+  {
+   "id": "agility",
+   "name": "疾跑强化",
+   "max": 100,
+   "desc": "移动速度 +1%"
+  },
+  {
+   "id": "gunnery",
+   "name": "枪械精通",
+   "max": 100,
+   "desc": "枪械伤害 +1.5%"
+  },
+  {
+   "id": "melee",
+   "name": "近战精通",
+   "max": 100,
+   "desc": "近战伤害 +2%"
+  },
+  {
+   "id": "medic",
+   "name": "医疗精通",
+   "max": 100,
+   "desc": "医疗包治疗 +1"
+  }
+ ],
+ "cars": [
+  [
+   "sedan",
+   "民用轿车",
+   40
+  ],
+  [
+   "sedan-sports",
+   "运动轿车",
+   40
+  ],
+  [
+   "hatchback-sports",
+   "运动掀背",
+   30
+  ],
+  [
+   "taxi",
+   "出租车",
+   40
+  ],
+  [
+   "suv",
+   "越野车",
+   60
+  ],
+  [
+   "police",
+   "警车",
+   60
+  ],
+  [
+   "ambulance",
+   "救护车",
+   80
+  ],
+  [
+   "van",
+   "面包车",
+   120
+  ],
+  [
+   "delivery",
+   "厢式货车",
+   150
+  ],
+  [
+   "firetruck",
+   "消防车",
+   150
+  ],
+  [
+   "garbage-truck",
+   "清运车",
+   250
+  ],
+  [
+   "truck",
+   "大卡车",
+   200
+  ],
+  [
+   "tank",
+   "主战坦克",
+   60
+  ],
+  [
+   "light_tank",
+   "轻坦",
+   60
+  ],
+  [
+   "armored_car",
+   "装甲车",
+   80
+  ],
+  [
+   "radar_tank",
+   "雷达车",
+   80
+  ],
+  [
+   "technical",
+   "武装皮卡",
+   60
+  ],
+  [
+   "apc",
+   "运兵车",
+   150
+  ],
+  [
+   "apc_heavy",
+   "重型运兵车",
+   200
+  ],
+  [
+   "rocket_truck",
+   "火箭卡车",
+   150
+  ],
+  [
+   "heli_attack",
+   "武装直升机",
+   80
+  ],
+  [
+   "heli_transport",
+   "运输直升机",
+   400
+  ]
+ ],
+ "plans": [
+  [
+   "fabricator",
+   "防弹衣",
+   6,
+   3
+  ],
+  [
+   "med_station",
+   "急救包",
+   4,
+   1
+  ],
+  [
+   "food_synth",
+   "口粮",
+   3,
+   1
+  ],
+  [
+   "workbench",
+   "当前口径 ×30",
+   3,
+   1
+  ],
+  [
+   "converter",
+   "异能 ×10",
+   5,
+   2
+  ],
+  [
+   "potion_brewer",
+   "血清",
+   5,
+   2
+  ]
+ ],
+ "mutations": {
+  "self_heal": {
+   "name": "自愈",
+   "desc": "脱战 5 秒后，每秒回复 %s 生命",
+   "from": [
+    1
+   ],
+   "to": [
+    10
+   ]
+  },
+  "regeneration": {
+   "name": "再生",
+   "desc": "生命低于 %s%% 时，每秒回复 %s 生命",
+   "from": [
+    30,
+    1.5
+   ],
+   "to": [
+    50,
+    12
+   ]
+  },
+  "tough_skin": {
+   "name": "坚韧皮肤",
+   "desc": "受到伤害 -%s%%",
+   "from": [
+    5
+   ],
+   "to": [
+    35
+   ]
+  },
+  "lifesteal": {
+   "name": "生命虹吸",
+   "desc": "击杀回复 %s 生命",
+   "from": [
+    3
+   ],
+   "to": [
+    30
+   ]
+  },
+  "iron_lungs": {
+   "name": "铁肺",
+   "desc": "体力消耗 -%s%%",
+   "from": [
+    10
+   ],
+   "to": [
+    55
+   ]
+  },
+  "robust": {
+   "name": "壮硕",
+   "desc": "体力上限 +%s",
+   "from": [
+    20
+   ],
+   "to": [
+    180
+   ]
+  },
+  "second_wind": {
+   "name": "第二口气",
+   "desc": "体力见底时立即回复 %s 体力（冷却 30 秒）",
+   "from": [
+    15
+   ],
+   "to": [
+    100
+   ]
+  },
+  "light_legs": {
+   "name": "铁腿",
+   "desc": "冲刺饱食消耗 -%s%%",
+   "from": [
+    20
+   ],
+   "to": [
+    100
+   ]
+  },
+  "rest": {
+   "name": "静息",
+   "desc": "站立时体力恢复 +%s%%",
+   "from": [
+    60
+   ],
+   "to": [
+    450
+   ]
+  },
+  "metabolism": {
+   "name": "代谢",
+   "desc": "饱食消耗 -%s%%",
+   "from": [
+    10
+   ],
+   "to": [
+    70
+   ]
+  },
+  "nap": {
+   "name": "小憩",
+   "desc": "每分钟回复 %s 体力和 %s 生命",
+   "from": [
+    5,
+    2
+   ],
+   "to": [
+    40,
+    15
+   ]
+  },
+  "combat_regen": {
+   "name": "战斗恢复",
+   "desc": "击杀后 %s 秒内，每秒回复 %s 生命",
+   "from": [
+    2,
+    1
+   ],
+   "to": [
+    6,
+    8
+   ]
+  },
+  "cheetah": {
+   "name": "猎豹",
+   "desc": "移动速度 +%s%%",
+   "from": [
+    3
+   ],
+   "to": [
+    32
+   ]
+  },
+  "silent_step": {
+   "name": "无声脚步",
+   "desc": "发出的噪音 -%s%%",
+   "from": [
+    20
+   ],
+   "to": [
+    85
+   ]
+  },
+  "cat_step": {
+   "name": "猫步",
+   "desc": "跳跃高度 +%s%%",
+   "from": [
+    10
+   ],
+   "to": [
+    100
+   ]
+  },
+  "dodge": {
+   "name": "闪避直觉",
+   "desc": "%s%% 概率完全免伤",
+   "from": [
+    3
+   ],
+   "to": [
+    25
+   ]
+  },
+  "accuracy": {
+   "name": "弹道校准",
+   "desc": "散布 -%s%%",
+   "from": [
+    10
+   ],
+   "to": [
+    70
+   ]
+  },
+  "grip": {
+   "name": "稳定握把",
+   "desc": "后坐力 -%s%%",
+   "from": [
+    20
+   ],
+   "to": [
+    90
+   ]
+  },
+  "crit": {
+   "name": "致命一击",
+   "desc": "%s%% 概率造成 %s 倍伤害",
+   "from": [
+    5,
+    1.5
+   ],
+   "to": [
+    25,
+    3
+   ]
+  },
+  "quickdraw": {
+   "name": "快枪手",
+   "desc": "射速冷却 -%s%%",
+   "from": [
+    8
+   ],
+   "to": [
+    50
+   ]
+  },
+  "claws": {
+   "name": "利爪",
+   "desc": "近战伤害 +%s%%",
+   "from": [
+    15
+   ],
+   "to": [
+    150
+   ]
+  },
+  "bleed": {
+   "name": "撕裂",
+   "desc": "近战命中附加 %s 秒流血（每秒 %s 伤害）",
+   "from": [
+    3,
+    3.5
+   ],
+   "to": [
+    5,
+    18
+   ]
+  },
+  "bloodthirst": {
+   "name": "嗜血",
+   "desc": "近战击杀回复 %s 生命",
+   "from": [
+    3
+   ],
+   "to": [
+    35
+   ]
+  },
+  "swift": {
+   "name": "迅捷",
+   "desc": "近战攻速 +%s%%，距离 +%s 米",
+   "from": [
+    8,
+    0.05
+   ],
+   "to": [
+    70,
+    0.8
+   ]
+  },
+  "elixir": {
+   "name": "秘药",
+   "desc": "医疗包治疗量 +%s",
+   "from": [
+    10
+   ],
+   "to": [
+    90
+   ]
+  },
+  "field_aid": {
+   "name": "战地急救",
+   "desc": "医疗包回复 %s%% 体力",
+   "from": [
+    25
+   ],
+   "to": [
+    100
+   ]
+  },
+  "serum": {
+   "name": "再生血清",
+   "desc": "用包后 8 秒持续回复 %s 生命",
+   "from": [
+    15
+   ],
+   "to": [
+    100
+   ]
+  },
+  "energizer": {
+   "name": "强心针",
+   "desc": "生命上限 +%s",
+   "from": [
+    15
+   ],
+   "to": [
+    150
+   ]
+  }
+ }
+}
